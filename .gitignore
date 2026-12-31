@@ -46,3 +46,7 @@ tmp/
 # Browser QA artifacts.
 .playwright-cli/
 **/.playwright-cli/
+
+# NumericBridge and benchmark results are intentionally tracked.
+!results/
+!results/**

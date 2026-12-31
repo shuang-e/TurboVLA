@@ -1,0 +1,196 @@
+{
+  "side_a": {
+    "kind": "recipe-lookup",
+    "schema_version": 1,
+    "query": {
+      "hardware": "ssh hust-npu-3",
+      "hardware_family": "ascend",
+      "task": "inference",
+      "framework": "PyTorch"
+    },
+    "matched": true,
+    "recipes": [
+      {
+        "id": "transformers-inference-sft-all",
+        "hardware_families": [
+          "nvidia",
+          "ascend",
+          "cpu"
+        ],
+        "tasks": [
+          "inference",
+          "sft"
+        ],
+        "frameworks": [
+          "transformers",
+          "pytorch",
+          "torch",
+          "peft",
+          "accelerate"
+        ],
+        "profile": "nb-default-v1",
+        "status": "standard",
+        "doc": "transformers-inference-sft.md",
+        "recommended_backend": "native-eager",
+        "avoid_cpu_port": false,
+        "deterministic_env": {
+          "PYTHONHASHSEED": "0",
+          "TOKENIZERS_PARALLELISM": "false"
+        },
+        "capture_points": [
+          "target_logprobs",
+          "distributions",
+          "loss_objective",
+          "gradients",
+          "updates"
+        ],
+        "pitfalls": [
+          "Freeze eval/no-grad for inference; disable dropout and fix batch/mask order for SFT.",
+          "Verify SDPA/eager attention backend explicitly; on Ascend/CUDA verify float32 matmul/reduction policies."
+        ],
+        "doc_path": "/mnt/hqy/NumericBridge/skills/precision-compare/references/recipes/transformers-inference-sft.md"
+      },
+      {
+        "id": "diffusion-generation-all",
+        "hardware_families": [
+          "nvidia",
+          "ascend",
+          "cpu"
+        ],
+        "tasks": [
+          "inference"
+        ],
+        "frameworks": [
+          "diffusers",
+          "sglang-diffusion",
+          "vllm-omni",
+          "xdit",
+          "mindie-sd",
+          "comfyui",
+          "pytorch",
+          "dit",
+          "minimax-h3",
+          "wan",
+          "hunyuanvideo"
+        ],
+        "profile": "nb-diffusion-v1",
+        "status": "standard",
+        "doc": "diffusion-generation.md",
+        "recommended_backend": "native-diffusion-or-diffusers-cpu",
+        "avoid_cpu_port": false,
+        "deterministic_env": {
+          "PYTHONHASHSEED": "0"
+        },
+        "capture_points": [
+          "diffusion-step",
+          "diffusion-latent",
+          "diffusion-pixel",
+          "frame_ssim_psnr_temporal"
+        ],
+        "pitfalls": [
+          "Generate initial noise x_T once on CPU and share the exact .npy/.npz file across both sides.",
+          "Judge with --profile nb-diffusion-v1; isolate DiT denoising from VAE decode by replaying identical z_0 through both VAEs."
+        ],
+        "doc_path": "/mnt/hqy/NumericBridge/skills/precision-compare/references/recipes/diffusion-generation.md"
+      }
+    ],
+    "fallback_recipes": []
+  },
+  "side_b": {
+    "kind": "recipe-lookup",
+    "schema_version": 1,
+    "query": {
+      "hardware": "CPU",
+      "hardware_family": "cpu",
+      "task": "inference",
+      "framework": "PyTorch"
+    },
+    "matched": true,
+    "recipes": [
+      {
+        "id": "transformers-inference-sft-all",
+        "hardware_families": [
+          "nvidia",
+          "ascend",
+          "cpu"
+        ],
+        "tasks": [
+          "inference",
+          "sft"
+        ],
+        "frameworks": [
+          "transformers",
+          "pytorch",
+          "torch",
+          "peft",
+          "accelerate"
+        ],
+        "profile": "nb-default-v1",
+        "status": "standard",
+        "doc": "transformers-inference-sft.md",
+        "recommended_backend": "native-eager",
+        "avoid_cpu_port": false,
+        "deterministic_env": {
+          "PYTHONHASHSEED": "0",
+          "TOKENIZERS_PARALLELISM": "false"
+        },
+        "capture_points": [
+          "target_logprobs",
+          "distributions",
+          "loss_objective",
+          "gradients",
+          "updates"
+        ],
+        "pitfalls": [
+          "Freeze eval/no-grad for inference; disable dropout and fix batch/mask order for SFT.",
+          "Verify SDPA/eager attention backend explicitly; on Ascend/CUDA verify float32 matmul/reduction policies."
+        ],
+        "doc_path": "/mnt/hqy/NumericBridge/skills/precision-compare/references/recipes/transformers-inference-sft.md"
+      },
+      {
+        "id": "diffusion-generation-all",
+        "hardware_families": [
+          "nvidia",
+          "ascend",
+          "cpu"
+        ],
+        "tasks": [
+          "inference"
+        ],
+        "frameworks": [
+          "diffusers",
+          "sglang-diffusion",
+          "vllm-omni",
+          "xdit",
+          "mindie-sd",
+          "comfyui",
+          "pytorch",
+          "dit",
+          "minimax-h3",
+          "wan",
+          "hunyuanvideo"
+        ],
+        "profile": "nb-diffusion-v1",
+        "status": "standard",
+        "doc": "diffusion-generation.md",
+        "recommended_backend": "native-diffusion-or-diffusers-cpu",
+        "avoid_cpu_port": false,
+        "deterministic_env": {
+          "PYTHONHASHSEED": "0"
+        },
+        "capture_points": [
+          "diffusion-step",
+          "diffusion-latent",
+          "diffusion-pixel",
+          "frame_ssim_psnr_temporal"
+        ],
+        "pitfalls": [
+          "Generate initial noise x_T once on CPU and share the exact .npy/.npz file across both sides.",
+          "Judge with --profile nb-diffusion-v1; isolate DiT denoising from VAE decode by replaying identical z_0 through both VAEs."
+        ],
+        "doc_path": "/mnt/hqy/NumericBridge/skills/precision-compare/references/recipes/diffusion-generation.md"
+      }
+    ],
+    "fallback_recipes": []
+  }
+}

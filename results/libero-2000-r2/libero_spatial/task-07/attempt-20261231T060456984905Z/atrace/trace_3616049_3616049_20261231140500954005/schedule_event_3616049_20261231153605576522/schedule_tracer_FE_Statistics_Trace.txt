@@ -1,0 +1,2 @@
+2026-12-31 15:36:05.658.732 Disk cache statistics:match times:6|reused times:2|reuse fail times:5|cache not existed times:5
+2026-12-31 15:36:05.658.741 Binary reuse statistics:match times:5|reused times:5|simple key mismatch times:5

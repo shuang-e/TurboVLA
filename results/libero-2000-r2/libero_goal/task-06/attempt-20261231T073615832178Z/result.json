@@ -1,0 +1,25 @@
+{
+  "script": "turbovla_libero_evaluation",
+  "ckpt_path": "/public_data/numericbridge/TurboVLA/checkpoints/libero/turbovla_libero.pth",
+  "task_suite_name": "libero_goal",
+  "requested_task_ids": [
+    6
+  ],
+  "num_trials_per_task": 50,
+  "num_open_loop_steps": 12,
+  "seed": 7,
+  "precision": "bf16",
+  "dinov3_output_hidden_states": true,
+  "tasks": [
+    {
+      "task_id": 6,
+      "task_description": "put the cream cheese in the bowl",
+      "episodes": 50,
+      "successes": 47,
+      "success_rate": 0.94
+    }
+  ],
+  "total_episodes": 50,
+  "total_successes": 47,
+  "overall_success_rate": 0.94
+}

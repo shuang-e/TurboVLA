@@ -1,0 +1,28 @@
+{
+  "numericbridge_commit": "409b31994d7869682ab8f5e9203b10f281af98ae",
+  "turbovla_repo_commit": "34b8b94",
+  "checkpoint": "/public_data/numericbridge/TurboVLA/checkpoints/libero/turbovla_libero.pth",
+  "checkpoint_sha256": "d031ad7be05a2f5d04afb3194ed26b0cb46083685edee7a5e145078a37d26bab",
+  "model_parameter_device": "npu:0",
+  "hardware": "Ascend 910B3",
+  "torch": "2.5.1",
+  "torch_npu": "2.5.1.post1",
+  "cann": "8.5.2",
+  "driver": "25.5.1",
+  "precision": "bf16",
+  "seed": 7,
+  "num_trials_per_task": 1,
+  "suite_summary": "/public_data/numericbridge/runs/standard-suites/summary.json",
+  "profile_a": "/public_data/numericbridge/runs/profile-a/result.json",
+  "profile_b": "/public_data/numericbridge/runs/profile-b/result.json",
+  "profile_diff": "/public_data/numericbridge/runs/profile-diff.json",
+  "receipts": [
+    "/mnt/hqy/numericbridge_cases/turbovla_libero_12_30/receipts/npu.json",
+    "/mnt/hqy/numericbridge_cases/turbovla_libero_12_30/receipts/npu-parity.json"
+  ],
+  "raw_logs_root": "/public_data/numericbridge/runs",
+  "execution_mode": "patched",
+  "patch": "TurboVLAPolicy device selection changed in case copy to prefer torch.npu when available",
+  "patch_path": "/public_data/numericbridge/case-tools/turbovla-npu.patch",
+  "patch_sha256": "17320dc9435061f3f3549df2c00ae6f78ff086b94ec6f5fd060611a9aa5d25ac"
+}

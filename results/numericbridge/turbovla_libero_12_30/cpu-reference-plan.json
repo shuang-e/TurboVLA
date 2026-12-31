@@ -1,0 +1,38 @@
+{
+  "kind": "cpu-reference-plan",
+  "schema_version": 1,
+  "task": "inference",
+  "profile": "nb-default-v1",
+  "side_id": "cpu-fp32",
+  "cpu_dtype": "fp32",
+  "scope_mode": "full-model",
+  "dtype_reason": "Using explicitly requested CPU FP32 reference.",
+  "target_framework": "PyTorch",
+  "backend": "PyTorch-cpu",
+  "same_framework_on_cpu": true,
+  "avoid_cpu_port": false,
+  "backend_reason": "Framework supports native CPU execution; run deterministic eager CPU mode.",
+  "repeat_capture_required": false,
+  "memory": {
+    "estimated_params": null,
+    "host_ram_bytes": 1157464158208,
+    "safe_budget_bytes": 868098118656,
+    "estimated_fp64_bytes": null,
+    "estimated_fp32_bytes": null
+  },
+  "deterministic_env": {
+    "OMP_NUM_THREADS": "16",
+    "MKL_NUM_THREADS": "16",
+    "OPENBLAS_NUM_THREADS": "16",
+    "PYTHONHASHSEED": "0",
+    "TOKENIZERS_PARALLELISM": "false"
+  },
+  "alignment_checklist": [
+    "Verify identical checkpoint file SHA-256 and model config between accelerator and CPU.",
+    "Record the CPU reference dtype and any intentional backend difference (e.g. vLLM vs PyTorch eager CPU) in the comparison contract.",
+    "Pass the accelerator compute dtype (e.g. --dtype bf16) to acceptance.py, not the CPU reference dtype.",
+    "Skip redundant same-side repeat noise capture on the deterministic CPU side; keep repeat capture on the accelerator side.",
+    "Replay exact token IDs, BOS/chat template, position IDs, and attention mask; capture raw pre-sampling full-vocabulary logprobs.",
+    "Keep prompt/continuation lengths bounded so CPU execution finishes within the stage timeout."
+  ]
+}

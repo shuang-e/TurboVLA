@@ -1,0 +1,43 @@
+[INFO] CCECPU(6791,aicpu_scheduler):2026-12-31-15:36:22.942.754 [main.cpp:330][main][tid:6791] Start parameter. deviceId=0, hostPid=3700098, pidSign=000000000000000000000000000000000000000000000000, profilingMode=0, vfId=0, logLevel=3, ccecpulogLevel=-1, aicpulogLevel=-1, deviceMode=0, aicpuSchedMode=0, hostProcName=, grpNameNum=0, grpNameList=[]
+[INFO] CCECPU(6791,aicpu_scheduler):2026-12-31-15:36:22.980.609 [aicpusd_resource_limit.cpp:53][AddToCgroup][tid:6791] Add to cgroup successfully, cmd:[cd /var/  && sudo ./tsdaemon_add_to_usermemory.sh memory 6791 0 0].
+[INFO] CCECPU(6791,aicpu_scheduler):2026-12-31-15:36:22.980.682 [aicpusd_interface_process.cpp:611][GetCurrentRunMode][tid:6791] Current aicpu mode is online (call from host).
+[INFO] CCECPU(6791,aicpu_scheduler):2026-12-31-15:36:22.980.718 [aicpusd_drv_manager.cpp:349][InitSocType][tid:6791] Soc type is 0, version is 1283
+[INFO] CCECPU(6791,aicpu_scheduler):2026-12-31-15:36:22.980.741 [aicpusd_drv_manager.cpp:203][GetNormalAicpuInfo][tid:6791] aicpuBitMap[252], aicpuNum[6].
+[INFO] CCECPU(6791,aicpu_scheduler):2026-12-31-15:36:22.980.753 [aicpusd_drv_manager.cpp:237][GetCcpuInfo][tid:6791] ccpuBitMap[1].
+[INFO] CCECPU(6791,aicpu_scheduler):2026-12-31-15:36:22.980.800 [aicpusd_drv_manager.cpp:123][GetNormalAicpuDCpuInfo][tid:6791] GetNormalAicpuDCpuInfo, deviceId[0], aicpu_num[6], aicpu_os_sched[1], ccpu_num[1], ccpu_os_sched[1], dcpu_num[1], dcpu_os_sched[1], tscpu_num[0], tscpu_os_sched[0].
+[INFO] CCECPU(6791,aicpu_scheduler):2026-12-31-15:36:22.980.810 [aicpusd_drv_manager.cpp:320][InitDrvMgrCaluniqueVfId][tid:6791] InitDrvMgr uniqueVfId=0, deviceId=0
+[INFO] CCECPU(6791,aicpu_scheduler):2026-12-31-15:36:22.980.816 [aicpusd_drv_manager.cpp:401][InitDrvMgr][tid:6791] host pid[3700098], host proc name[], vf id[0], first aicpu index[0], aicpu num[6], dcpu base index[1], dcpu num[1].
+[INFO] CCECPU(6791,aicpu_scheduler):2026-12-31-15:36:22.980.826 [aicpusd_drv_manager.cpp:597][CheckBindHostPid][tid:6791] Start query process host pid
+[INFO] CCECPU(6791,aicpu_scheduler):2026-12-31-15:36:22.980.841 [aicpusd_drv_manager.cpp:610][CheckBindHostPid][tid:6791] Query process host pid end, ret=0, hostpid=3700098, expect=3700098, cpType=0
+[INFO] CCECPU(6791,aicpu_scheduler):2026-12-31-15:36:22.980.848 [aicpusd_drv_manager.cpp:625][CheckBindHostPid][tid:6791] call drvQueryProcessHostPid successfully, hostpid[3700098], cpType[0]
+[INFO] CCECPU(6791,aicpu_scheduler):2026-12-31-15:36:22.981.366 [aicpusd_resource_manager.cpp:264][InitBufManager][tid:6791] Aicpu schedule SetBuffCfg successfully!
+[INFO] CCECPU(6791,aicpu_scheduler):2026-12-31-15:36:22.982.290 [aicpusd_drv_manager.cpp:470][InitDrvSchedModule][tid:6791] Enable process drv queue msg on ccpu, ret is 0.
+[INFO] CCECPU(6791,aicpu_scheduler):2026-12-31-15:36:22.982.315 [aicpusd_monitor.cpp:239][SetModelTimeoutFlag][tid:6791] Not set aicpu model timeout. Env is not set.
+[INFO] CCECPU(6791,aicpu_scheduler):2026-12-31-15:36:22.982.894 [aicpusd_monitor.cpp:160][InitMonitor][tid:6791] Init aicpu monitor successfully, taskTimeout=28s, tickFreq=50000000
+[INFO] DRV(6791,aicpu_scheduler):2026-12-31-15:36:22.990.447 [grp_mng.c:81][bufmng] [halGrpCreate] Create grp. (grp_name=svm_share_grp_6791; grp_id=245; max_size=0; cache_flag=0)
+[INFO] DRV(6791,aicpu_scheduler):2026-12-31-15:36:22.990.479 [grp_mng.c:144][bufmng] [halGrpAddProc] add grp succ, name:svm_share_grp_6791, pid:6791, grp_id:245, admin:1 alloc:0 read:1 write:1 
+[INFO] DRV(6791,aicpu_scheduler):2026-12-31-15:36:22.990.628 [drv_buff_mbuf.c:65][bufmng] [mbufSetPrivFlag] Set mbuf priv flag success. (flag=0, g_mbuf_priv_flag=0)
+[INFO] DRV(6791,aicpu_scheduler):2026-12-31-15:36:22.990.639 [grp_mng.c:212][bufmng] [halGrpAttach] grp attach, grp_name:svm_share_grp_6791, grp_id:245, timeout:0ms
+[INFO] CCECPU(6791,aicpu_scheduler):2026-12-31-15:36:22.990.656 [aicpusd_worker.cpp:73][ThreadPool][tid:6791] ThreadPool
+[INFO] TDT(6791,aicpu_scheduler):2026-12-31-15:36:22.991.899 [tsd_event_client.cpp:643][SetSubProcScheduleMode][tid:6791] [TsdEventClient] Enter Set ScheduleMode deviceid[0],hostPid[3700098],vfId[0].
+[INFO] TDT(6791,aicpu_scheduler):2026-12-31-15:36:22.991.945 [tsd_event_client.cpp:664][SetSubProcScheduleMode][tid:6791] [TsdEventClient] Submit event Set ScheduleMode to tsd successfully.
+[INFO] CCECPU(6791,aicpu_scheduler):2026-12-31-15:36:22.991.953 [aicpusd_threads_process.cpp:62][LoadKernelSo][tid:6791] Start to preload aicpu so.
+[WARNING] CCECPU(6791,aicpu_scheduler):2026-12-31-15:36:22.991.999 [ae_kernel_lib_fwk.cc:329][LoadTfSo][tid:6791][AICPU_PROCESSER] load tensorflow so failed, ret is[11002]
+[INFO] CCECPU(6791,aicpu_scheduler):2026-12-31-15:36:23.078.227 [aicpusd_threads_process.cpp:66][LoadKernelSo][tid:6791] End to preload aicpu so.
+[INFO] CCECPU(6791,aicpu_scheduler):2026-12-31-15:36:23.078.276 [aicpusd_threads_process.cpp:82][LoadExtendKernelSo][tid:6791] Start to preload extend kernel so.
+[INFO] CCECPU(6791,aicpu_scheduler):2026-12-31-15:36:23.081.263 [aicpusd_threads_process.cpp:86][LoadExtendKernelSo][tid:6791] End to preload extend kernel so.
+[INFO] CCECPU(6791,aicpu_scheduler):2026-12-31-15:36:23.081.712 [aicpusd_period_statistic.cpp:133][SetThreadAffinity][tid:6810] aicpu bind by self success
+[INFO] CCECPU(6791,aicpu_scheduler):2026-12-31-15:36:23.084.354 [aicpusd_cust_so_manager.cpp:83][InitAicpuCustSoManager][tid:6791] Cust so manager init successfully, dir=/home/CustAiCpuUser/cust_aicpu_0_0_3700098/, runMode=0, schedMode=0.
+[INFO] CCECPU(6791,aicpu_scheduler):2026-12-31-15:36:23.084.392 [main.cpp:360][main][tid:6791] Aicpu schedule start successfully, LD_LIBRARY_PATH=/usr/lib64/aicpu_kernels/0/aicpu_kernels_device/:/usr/lib64/aicpu_kernels/0/aicpu_kernels_device/sand_box/:/home/HwHiAiUser/hs/0/runtime/lib64/:/usr/lib64/device-compat-plugin/0/:/usr/lib64/device-sw-plugin/0/device-sw-plugin/:
+[INFO] CCECPU(6791,aicpu_scheduler):2026-12-31-15:36:23.084.402 [main.cpp:371][main][tid:6791] Aicpu schedule attach and init successfully.
+[INFO] TDT(6791,aicpu_scheduler):2026-12-31-15:36:23.084.413 [tsd_event_client.cpp:383][ReportMsgToTsd][tid:6791] [TsdEventClient] Enter ReportMsgToTsd deviceid[0],hostPid[3700098],vfId[0].
+[INFO] TDT(6791,aicpu_scheduler):2026-12-31-15:36:23.084.422 [tsd_event_client.cpp:399][ReportMsgToTsd][tid:6791] [TsdEventClient] subCapabilityType[8], value[1]
+[INFO] TDT(6791,aicpu_scheduler):2026-12-31-15:36:23.084.567 [tsd_event_client.cpp:406][ReportMsgToTsd][tid:6791] [TsdEventClient] Submit event ReportMsgToTsd to tsd successfully.
+[INFO] CCECPU(6791,aicpu_scheduler):2026-12-31-15:36:23.086.021 [main.cpp:203][RegQueueScheduleModuleCallBack][tid:6791] Register queue schedule module callback successfully.
+[INFO] TDT(6791,aicpu_scheduler):2026-12-31-15:36:23.086.042 [tsd_event_client.cpp:266][TsdStartupResponse][tid:6791] [TsdEventClient] TsdStartupResponseProc to dev[0] pid[4060] hostpid[3700098] vfId[0] is running.
+[INFO] TDT(6791,aicpu_scheduler):2026-12-31-15:36:23.086.450 [tsd_event_client.cpp:285][TsdStartupResponse][tid:6791] [TsdEventClient] Submit event TSD_EVENT_START_RSP to tsd successfully.
+[INFO] CCECPU(6791,aicpu_scheduler):2026-12-31-15:36:23.086.464 [main.cpp:388][main][tid:6791] Aicpu startup response return successfully.
+[INFO] TDT(6791,aicpu_scheduler):2026-12-31-15:36:23.086.473 [tsd_event_client.cpp:230][DoLoopProcessEvent][tid:6791] [TsdEventClient] Start waiting  event, deviceId=0.
+[INFO] CCECPU(6791,aicpu_scheduler):2026-12-31-15:36:28.189.240 [aicpusd_event_process.cpp:377][ProcessSetTimeoutEvent][tid:6803] Get opTimeoutEnable[1] value[547] waitTimeoutEnable[0] value[0] from ts success.
+[INFO] CCECPU(6791,aicpu_scheduler):2026-12-31-15:36:28.189.290 [aicpusd_monitor.cpp:445][SetOpExecuteTimeOut][tid:6803] Get enable op execute timeout config from ts. timeout[547]s tickFrequency[27350000000]
+[INFO] CCECPU(6791,aicpu_scheduler):2026-12-31-15:37:06.676.842 [ae_so_manager.cc:258][GetApi][tid:6804][AICPU_PROCESSER] Get api RunCpuKernel from so libcpu_kernels.so success.

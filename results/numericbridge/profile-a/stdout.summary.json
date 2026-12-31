@@ -1,0 +1,26 @@
+{
+  "kind": "generic",
+  "total_lines": 160,
+  "total_chars": 17555,
+  "test_summary": [],
+  "error_highlights": [],
+  "tail_lines": [
+    "error: failed to compute relocation: R_AARCH64_PREL32, Invalid data was encountered while parsing the file",
+    "error: failed to compute relocation: R_AARCH64_PREL32, Invalid data was encountered while parsing the file",
+    "error: failed to compute relocation: R_AARCH64_PREL32, Invalid data was encountered while parsing the file",
+    "error: failed to compute relocation: R_AARCH64_PREL32, Invalid data was encountered while parsing the file",
+    "error: failed to compute relocation: R_AARCH64_PREL32, Invalid data was encountered while parsing the file",
+    "error: failed to compute relocation: R_AARCH64_PREL32, Invalid data was encountered while parsing the file",
+    "error: failed to compute relocation: R_AARCH64_PREL32, Invalid data was encountered while parsing the file",
+    "error: failed to compute relocation: R_AARCH64_PREL32, Invalid data was encountered while parsing the file",
+    "error: failed to compute relocation: R_AARCH64_PREL32, Invalid data was encountered while parsing the file",
+    "error: failed to compute relocation: R_AARCH64_PREL32, Invalid data was encountered while parsing the file",
+    "error: failed to compute relocation: R_AARCH64_PREL32, Invalid data was encountered while parsing the file",
+    "[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]",
+    "[Warning]: datasets path /mnt/hqy/starVLA/LIBERO/libero/libero/../datasets does not exist!",
+    "[Warning]: datasets path /mnt/hqy/starVLA/LIBERO/libero/libero/../datasets does not exist!",
+    "{\"action_chunk_lengths\": [12], \"episode_ms\": 54533.34689105395, \"episode_success\": true, \"latency_p50_ms\": 78.33940297132358, \"latency_p95_ms\": 80.57418172829784, \"model_parameter_device\": \"npu:0\", \"seed\": 7, \"suite\": \"libero_object\", \"task"
+  ],
+  "source": "/public_data/numericbridge/runs/profile-a/stdout.log",
+  "raw_saved": "/public_data/numericbridge/runs/profile-a/stdout.log.raw"
+}

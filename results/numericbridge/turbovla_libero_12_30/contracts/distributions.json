@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "sides": {
+    "side_a": "A",
+    "side_b": "cpu-fp32"
+  }
+}

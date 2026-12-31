@@ -1,0 +1,9 @@
+2026-12-31 12:54:54.729.958 pid=3552428,tid=3552428,start=1798692890434031363,duration=239705332ns,msg=GELib::InitializePrepare
+2026-12-31 12:54:54.729.969 pid=3552428,tid=3552428,start=1798692890674520567,duration=11260ns,msg=InnerInitialize::SystemInitialize
+2026-12-31 12:54:54.729.972 pid=3552428,tid=3552428,start=1798692890675446260,duration=1489765ns,msg=InnerInitialize::EngineInitialize
+2026-12-31 12:54:54.729.974 pid=3552428,tid=3552428,start=1798692890677471667,duration=105988789ns,msg=OpsKernelManager::LoadPluginManagerSo
+2026-12-31 12:54:54.729.976 pid=3552428,tid=3552428,start=1798692890676941395,duration=4043548677ns,msg=InnerInitialize::OpsManagerInitialize
+2026-12-31 12:54:54.729.977 pid=3552428,tid=3552428,start=1798692894720514842,duration=8978550ns,msg=InnerInitialize::OpsKernelBuilderManager
+2026-12-31 12:54:54.729.979 pid=3552428,tid=3552428,start=1798692894729500462,duration=10501ns,msg=InnerInitialize::HostCpuEngineInitialize
+2026-12-31 12:54:54.729.987 pid=3552428,tid=3552428,start=1798692894729513873,duration=24190ns,msg=InnerInitialize::AnalyzerInitialize
+2026-12-31 12:54:54.729.988 pid=3552428,tid=3552428,start=1798692890674106126,duration=4055443687ns,msg=GELib::Initialize

@@ -1,0 +1,457 @@
+[INFO] ATRACE(3450552,python):2026-12-31-11:04:07.159.244 [trace_recorder.c:128](tid:3450552) get path by env ASCEND_WORK_PATH: /public_data/numericbridge/runs/libero-2000-r2/libero_10/task-05/attempt-20261231T030403234717Z
+[INFO] RUNTIME(3450552,python):2026-12-31-11:04:07.161.922 [task_fail_callback_data_manager.cc:88] 3450552 TaskFailCallBackManager: Constructor.
+[INFO] HCCL(3450552,python):2026-12-31-11:04:07.267.898 [adapter_rts.cc:2486] [3450552][adapter_rts.cc][CallBackInitRts] g_deviceType [7] g_deviceLogicId [-1] g_devicePhyId [-1]
+[EVENT] PROFILING(3450552,python):2026-12-31-11:04:07.350.538 [msprof_callback_impl.cpp:383] >>> (tid:3450552) Started to register profiling ctrl callback.
+[EVENT] PROFILING(3450552,python):2026-12-31-11:04:07.350.721 [msprof_callback_impl.cpp:390] >>> (tid:3450552) Started to register profiling hash id callback.
+[INFO] PROFILING(3450552,python):2026-12-31-11:04:07.350.727 [prof_atls_plugin.cpp:117] (tid:3450552) RegisterProfileCallback, callback type is 7
+[EVENT] PROFILING(3450552,python):2026-12-31-11:04:07.350.732 [msprof_callback_impl.cpp:397] >>> (tid:3450552) Started to register profiling enable host freq callback.
+[INFO] PROFILING(3450552,python):2026-12-31-11:04:07.350.736 [prof_atls_plugin.cpp:117] (tid:3450552) RegisterProfileCallback, callback type is 8
+[EVENT] PROFILING(3450552,python):2026-12-31-11:04:07.350.739 [msprof_callback_impl.cpp:404] >>> (tid:3450552) Started to register profiling typeId callback.
+[INFO] PROFILING(3450552,python):2026-12-31-11:04:07.350.742 [prof_atls_plugin.cpp:117] (tid:3450552) RegisterProfileCallback, callback type is 6
+[INFO] PROFILING(3450552,python):2026-12-31-11:04:07.362.937 [prof_atls_plugin.cpp:230] (tid:3450552) Module[48] register callback of ctrl handle.
+[INFO] PROFILING(3450552,python):2026-12-31-11:04:08.822.860 [prof_atls_plugin.cpp:230] (tid:3450552) Module[61] register callback of ctrl handle.
+[INFO] PROFILING(3450552,python):2026-12-31-11:04:08.958.543 [prof_atls_plugin.cpp:230] (tid:3450552) Module[45] register callback of ctrl handle.
+[INFO] GE(3450552,python):2026-12-31-11:04:09.124.981 [ge_call_wrapper.h:109]3450552 ~FuncPerfScope:[GEPERFTRACE] The time cost of OpTilingManager::LoadSo is [166340] micro seconds.
+[INFO] RUNTIME(3450552,python):2026-12-31-11:04:09.882.650 [runtime_keeper.cc:158] 3450552 CreateRuntimeImpl: Open libruntime_v100.so successfully
+[INFO] RUNTIME(3450552,python):2026-12-31-11:04:09.882.818 [runtime.cc:5630] 3450552 GetVisibleDevices: real deviceCnt:8 userDeviceCnt:1 isSetVisibleDev:1 ASCEND_RT_VISIBLE_DEVICES:[5] available visible devices:[5]
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.884.832 [package_worker_factory.cpp:39][RegisterPackageWorkerCreator][tid:3450552] Register[4] package worker was created successfully
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.884.846 [package_worker_factory.cpp:39][RegisterPackageWorkerCreator][tid:3450552] Register[6] package worker was created successfully
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.884.858 [package_worker_factory.cpp:39][RegisterPackageWorkerCreator][tid:3450552] Register[5] package worker was created successfully
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.884.865 [package_worker_factory.cpp:39][RegisterPackageWorkerCreator][tid:3450552] Register[0] package worker was created successfully
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.884.868 [package_worker_factory.cpp:39][RegisterPackageWorkerCreator][tid:3450552] Register[1] package worker was created successfully
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.884.872 [package_worker_factory.cpp:39][RegisterPackageWorkerCreator][tid:3450552] Register[8] package worker was created successfully
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.884.877 [package_worker_factory.cpp:39][RegisterPackageWorkerCreator][tid:3450552] Register[2] package worker was created successfully
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.884.881 [package_worker_factory.cpp:39][RegisterPackageWorkerCreator][tid:3450552] Register[3] package worker was created successfully
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.884.893 [package_worker_factory.cpp:39][RegisterPackageWorkerCreator][tid:3450552] Register[9] package worker was created successfully
+[INFO] PROFILING(3450552,python):2026-12-31-11:04:09.885.110 [prof_atls_plugin.cpp:230] (tid:3450552) Module[7] register callback of ctrl handle.
+[INFO] IDEDD(3450552,python):2026-12-31-11:04:09.885.482 [adx_dump_record.cpp:644][tid:3450912] start dump thread, remote dump record temp path : /public_data/numericbridge/runs/libero-2000-r2/libero_10/task-05/attempt-20261231T030403234717Z/.
+[INFO] DRV(3450552,python):2026-12-31-11:04:09.885.860 [drv_share_log.c:240][ascend][curpid:3450552,3450913][drv][hdc][share_log_read_in_single_module]Server create success. (dev_id=0; fid=0; pid=3450552; service_type="service_dump")
+[INFO] DRV(3450552,python):2026-12-31-11:04:09.886.028 [drv_share_log.c:240][ascend][curpid:3450552,3450913][drv][hdc][share_log_read_in_single_module]Server create success. (dev_id=1; fid=0; pid=3450552; service_type="service_dump")
+[INFO] DRV(3450552,python):2026-12-31-11:04:09.886.198 [drv_share_log.c:240][ascend][curpid:3450552,3450913][drv][hdc][share_log_read_in_single_module]Server create success. (dev_id=2; fid=0; pid=3450552; service_type="service_dump")
+[INFO] DRV(3450552,python):2026-12-31-11:04:09.886.340 [drv_share_log.c:240][ascend][curpid:3450552,3450913][drv][hdc][share_log_read_in_single_module]Server create success. (dev_id=3; fid=0; pid=3450552; service_type="service_dump")
+[INFO] DRV(3450552,python):2026-12-31-11:04:09.886.425 [drv_share_log.c:240][ascend][curpid:3450552,3450913][drv][hdc][share_log_read_in_single_module]Server create success. (dev_id=4; fid=0; pid=3450552; service_type="service_dump")
+[INFO] DRV(3450552,python):2026-12-31-11:04:09.886.511 [drv_share_log.c:240][ascend][curpid:3450552,3450913][drv][hdc][share_log_read_in_single_module]Server create success. (dev_id=5; fid=0; pid=3450552; service_type="service_dump")
+[INFO] DRV(3450552,python):2026-12-31-11:04:09.886.652 [drv_share_log.c:240][ascend][curpid:3450552,3450913][drv][hdc][share_log_read_in_single_module]Server create success. (dev_id=6; fid=0; pid=3450552; service_type="service_dump")
+[INFO] DRV(3450552,python):2026-12-31-11:04:09.886.843 [drv_share_log.c:240][ascend][curpid:3450552,3450913][drv][hdc][share_log_read_in_single_module]Server create success. (dev_id=7; fid=0; pid=3450552; service_type="service_dump")
+[INFO] IDEDD(3450552,python):2026-12-31-11:04:09.888.644 [dump_manager.cpp:145][tid:3450552] Set 3 dump setting, status: on, dump switch: 3
+[INFO] PROFILING(3450552,python):2026-12-31-11:04:09.889.459 [prof_atls_plugin.cpp:230] (tid:3450552) Module[48] register callback of ctrl handle.
+[EVENT] PROFILING(3450552,python):2026-12-31-11:04:09.889.523 [msprof_callback_impl.cpp:111] >>> (tid:3450552) MsprofCtrlCallback called, type: 255
+[EVENT] PROFILING(3450552,python):2026-12-31-11:04:09.889.704 [ai_drv_dev_api.cpp:333] >>> (tid:3450552) Succeeded to DrvGetApiVersion version: 0x72418
+[INFO] ASCENDCL(3450552,python):2026-12-31-11:04:09.889.930 [acl.cpp:282]3450552 GetAllPackageVersion: Version of runtime package is 8.5.2
+[INFO] ASCENDCL(3450552,python):2026-12-31-11:04:09.889.958 [acl.cpp:282]3450552 GetAllPackageVersion: Version of runtime package is 8.5.2
+[INFO] ASCENDCL(3450552,python):2026-12-31-11:04:09.889.986 [acl.cpp:282]3450552 GetAllPackageVersion: Version of bisheng-compiler package is 8.5.2
+[INFO] ASCENDCL(3450552,python):2026-12-31-11:04:09.890.014 [acl.cpp:282]3450552 GetAllPackageVersion: Version of hccl package is 8.5.2
+[INFO] ASCENDCL(3450552,python):2026-12-31-11:04:09.890.050 [acl.cpp:282]3450552 GetAllPackageVersion: Version of oam-tools package is 8.5.2
+[INFO] ASCENDCL(3450552,python):2026-12-31-11:04:09.890.082 [acl.cpp:282]3450552 GetAllPackageVersion: Version of ops-legacy package is 8.5.2
+[INFO] ASCENDCL(3450552,python):2026-12-31-11:04:09.890.112 [acl.cpp:282]3450552 GetAllPackageVersion: Version of ops-legacy package is 8.5.2
+[INFO] ASCENDCL(3450552,python):2026-12-31-11:04:09.890.169 [acl.cpp:282]3450552 GetAllPackageVersion: Version of driver package is 25.5.1
+[INFO] ATRACE(3450552,python):2026-12-31-11:04:09.894.248 [atrace_client_core.c:160](tid:3450552) start to receive device[5] trace log.
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.894.326 [client_manager.cpp:466][IsHostEnvironment][tid:3450552] [TsdClient] logicDeviceId[5], hostaicpunum[0]
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.894.334 [client_manager.cpp:495][GetClientRunMode][tid:3450552] runMode:0
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.894.337 [client_manager.cpp:133][GetInstance][tid:3450552] [ClientManager] Current mode:1
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.894.351 [process_mode_base.cpp:154][GetLogLevel][tid:3450552] [TsdClient] get ASCEND_GLOBAL_LOG_LEVEL [] ASCEND_GLOBAL_EVENT_ENABLE [] ASCEND_MODULE_LOG_LEVEL []
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.894.439 [process_mode_manager.cpp:93][OpenProcess][tid:3450552] [ProcessModeManager] enter into open process deviceId[5] rankSize[0]
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.894.520 [process_mode_manager.cpp:210][IsSupportCommonSink][tid:3450552] mutexFile[/usr/local/Ascend/driver/lib64/driver/sink_file_mutex_0.cfg] found means supporting common sink
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.894.599 [process_mode_manager.cpp:507][InitTsdClient][tid:3450552] [TsdClient] deviceId[5] begin to init hdc client
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.895.150 [version_verify.cpp:39][SetVersionInfo][tid:3450552] VersionVerify: send client version to server
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.896.257 [version_verify.cpp:71][PeerVersionCheck][tid:3450552] VersionVerify: Check client version info, server[1230], client[1230]
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.896.264 [version_verify.cpp:92][ParseVersionInfo][tid:3450552] VersionVerify: pass client version info success
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.896.267 [hdc_client.cpp:271][CheckHdcConnection][tid:3450552] Service[2] create hdc successfully.
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.896.352 [package_process_config.cpp:227][SetConfigDataOnHost][tid:3450552] insert package:Ascend-aicpu_legacy.tar.gz config
+[WARNING] TDT(3450552,python):2026-12-31-11:04:09.896.369 [package_process_config.cpp:107][GetHostFilePath][tid:3450552] cannot get package file:/usr/local/Ascend/cann-8.5.2/opp/Ascend/aicpu/Ascend910-aicpu_legacy.tar.gz, reason:No such file or directory
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.896.375 [package_process_config.cpp:227][SetConfigDataOnHost][tid:3450552] insert package:Ascend910-aicpu_legacy.tar.gz config
+[WARNING] TDT(3450552,python):2026-12-31-11:04:09.896.387 [package_process_config.cpp:107][GetHostFilePath][tid:3450552] cannot get package file:/usr/local/Ascend/cann-8.5.2/opp/Ascend/aicpu/Ascend310P-aicpu_legacy.tar.gz, reason:No such file or directory
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.896.391 [package_process_config.cpp:227][SetConfigDataOnHost][tid:3450552] insert package:Ascend310P-aicpu_legacy.tar.gz config
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.896.409 [package_process_config.cpp:227][SetConfigDataOnHost][tid:3450552] insert package:aicpu_hccl.tar.gz config
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.896.424 [package_process_config.cpp:227][SetConfigDataOnHost][tid:3450552] insert package:aicpu_hcomm.tar.gz config
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.896.436 [package_process_config.cpp:227][SetConfigDataOnHost][tid:3450552] insert package:cann-hcomm-compat.tar.gz config
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.896.448 [package_process_config.cpp:227][SetConfigDataOnHost][tid:3450552] insert package:cann-hccd-compat.tar.gz config
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.896.459 [package_process_config.cpp:227][SetConfigDataOnHost][tid:3450552] insert package:cann-udf-compat.tar.gz config
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.896.474 [package_process_config.cpp:227][SetConfigDataOnHost][tid:3450552] insert package:cann-tsch-compat.tar.gz config
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.897.864 [version_verify.cpp:117][SpecialFeatureCheck][tid:3450552] VersionVerify: previous type[69], supported
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.898.417 [process_mode_manager.cpp:210][IsSupportCommonSink][tid:3450552] mutexFile[/usr/local/Ascend/driver/lib64/driver/sink_file_mutex_0.cfg] found means supporting common sink
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.898.424 [process_mode_manager.cpp:228][LoadSysOpKernel][tid:3450552] [TsdClient][logicDeviceId_=5] use legacy package
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.898.582 [client_manager.cpp:279][CheckPackageExistsOnce][tid:3450552] [TsdClient][deviceId=5] pkg size[0] in path[/usr/local/Ascend/cann-8.5.2/opp/built-in/] must be only one, skip send package, packageType[6]
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.898.588 [process_mode_manager.cpp:233][LoadSysOpKernel][tid:3450552] [TsdClient][logicDeviceId_=5] can not find aicpu packages
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.898.604 [process_mode_manager.cpp:210][IsSupportCommonSink][tid:3450552] mutexFile[/usr/local/Ascend/driver/lib64/driver/sink_file_mutex_0.cfg] found means supporting common sink
+[INFO] TDT(3450552,python):2026-12-31-11:04:09.898.630 [package_process_config.cpp:301][GetPkgHostAndDeviceDstPath][tid:3450552] get orgFile:/usr/local/Ascend/cann-8.5.2/opp/Ascend/aicpu/Ascend-aicpu_legacy.tar.gz, dstFile:/home/HwHiAiUser/hdcd/device0/aicpu/3450552_Ascend-aicpu_legacy.tar.gz
+[WARNING] TDT(3450552,python):2026-12-31-11:04:10.380.112 [process_mode_manager.cpp:2303][LoadPackageToDeviceByConfig][tid:3450552] cannot find package:Ascend310P-aicpu_legacy.tar.gz, optional is true skip
+[WARNING] TDT(3450552,python):2026-12-31-11:04:10.380.125 [process_mode_manager.cpp:2303][LoadPackageToDeviceByConfig][tid:3450552] cannot find package:Ascend910-aicpu_legacy.tar.gz, optional is true skip
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.380.138 [package_process_config.cpp:301][GetPkgHostAndDeviceDstPath][tid:3450552] get orgFile:/usr/local/Ascend/cann-8.5.2/opp/built-in/op_impl/aicpu/kernel/aicpu_hccl.tar.gz, dstFile:/home/HwHiAiUser/hdcd/device0/aicpu/3450552_aicpu_hccl.tar.gz
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.381.354 [package_process_config.cpp:301][GetPkgHostAndDeviceDstPath][tid:3450552] get orgFile:/usr/local/Ascend/cann-8.5.2/opp/built-in/op_impl/aicpu/kernel/aicpu_hcomm.tar.gz, dstFile:/home/HwHiAiUser/hdcd/device0/aicpu/3450552_aicpu_hcomm.tar.gz
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.421.018 [package_process_config.cpp:301][GetPkgHostAndDeviceDstPath][tid:3450552] get orgFile:/usr/local/Ascend/cann-8.5.2/compat/cann-hcomm-compat.tar.gz, dstFile:/home/HwHiAiUser/hdcd/device0/aicpu/3450552_cann-hcomm-compat.tar.gz
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.440.568 [process_mode_manager.cpp:2342][GetCurHostMutexFile][tid:3450552] get masterId:5, logicDeviceId:5, devOsId:5, mutexFile:sink_file_mutex_5.cfg, maxcount:8
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.440.579 [process_mode_manager.cpp:413][SendHostPackageComplex][tid:3450552] get host mutex file:/usr/local/Ascend/driver/lib64/driver/sink_file_mutex_5.cfg, logicDeviceId:5
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.440.639 [version_verify.cpp:117][SpecialFeatureCheck][tid:3450552] VersionVerify: previous type[67], supported
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.440.688 [process_mode_manager.cpp:717][GetDeviceCheckCodeOnce][tid:3450552] [TsdClient][deviceId=5] [sessionId=1] wait package info response
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.441.235 [package_process_config.cpp:301][GetPkgHostAndDeviceDstPath][tid:3450552] get orgFile:/usr/local/Ascend/cann-8.5.2/compat/cann-tsch-compat.tar.gz, dstFile:/home/HwHiAiUser/hdcd/device0/aicpu/3450552_cann-tsch-compat.tar.gz
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.475.591 [process_mode_manager.cpp:2342][GetCurHostMutexFile][tid:3450552] get masterId:5, logicDeviceId:5, devOsId:5, mutexFile:sink_file_mutex_5.cfg, maxcount:8
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.475.600 [process_mode_manager.cpp:413][SendHostPackageComplex][tid:3450552] get host mutex file:/usr/local/Ascend/driver/lib64/driver/sink_file_mutex_5.cfg, logicDeviceId:5
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.475.639 [process_mode_manager.cpp:507][InitTsdClient][tid:3450552] [TsdClient] deviceId[5] begin to init hdc client
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.476.055 [version_verify.cpp:39][SetVersionInfo][tid:3450552] VersionVerify: send client version to server
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.477.153 [version_verify.cpp:71][PeerVersionCheck][tid:3450552] VersionVerify: Check client version info, server[1230], client[1230]
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.477.160 [version_verify.cpp:92][ParseVersionInfo][tid:3450552] VersionVerify: pass client version info success
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.477.163 [hdc_client.cpp:271][CheckHdcConnection][tid:3450552] Service[2] create hdc successfully.
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.477.170 [version_verify.cpp:117][SpecialFeatureCheck][tid:3450552] VersionVerify: previous type[67], supported
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.477.197 [process_mode_manager.cpp:717][GetDeviceCheckCodeOnce][tid:3450552] [TsdClient][deviceId=5] [sessionId=1] wait package info response
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.478.282 [process_mode_manager.cpp:507][InitTsdClient][tid:3450552] [TsdClient] deviceId[5] begin to init hdc client
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.478.356 [version_verify.cpp:39][SetVersionInfo][tid:3450552] VersionVerify: send client version to server
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.478.650 [version_verify.cpp:71][PeerVersionCheck][tid:3450552] VersionVerify: Check client version info, server[1230], client[1230]
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.478.655 [version_verify.cpp:92][ParseVersionInfo][tid:3450552] VersionVerify: pass client version info success
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.478.657 [hdc_client.cpp:271][CheckHdcConnection][tid:3450552] Service[2] create hdc successfully.
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.478.663 [process_mode_manager.cpp:566][ConstructOpenMsg][tid:3450552] [TsdClient] tsd get process sign successfully, procpid[3450552] signSize[48]
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.478.671 [version_verify.cpp:117][SpecialFeatureCheck][tid:3450552] VersionVerify: previous type[6], supported
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.478.710 [process_mode_manager.cpp:114][OpenProcess][tid:3450552] [ProcessModeManager] deviceId[5] sessionId[1] rankSize[0], wait subprocess start response
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.677.990 [stub_process_mode_nowin.cpp:62][ProcessQueueForMdc][tid:3450552] [TsdClient] it is unnecessary for current mode[0] to grant queue auth to aicpusd
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.678.000 [stub_process_mode_nowin.cpp:101][OpenInHost][tid:3450552] enter into OpenInHost deviceid[5]
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.678.030 [client_manager.cpp:466][IsHostEnvironment][tid:3450552] [TsdClient] logicDeviceId[5], hostaicpunum[0]
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.678.035 [stub_process_mode_nowin.cpp:105][OpenInHost][tid:3450552] host cpu does not support
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.678.037 [process_mode_manager.cpp:138][OpenProcess][tid:3450552] [TsdClient][deviceId=5] [sessionId=1] start hccp and computer process success
+[INFO] DRV(3450552,python):2026-12-31-11:04:10.678.069 [event_sched.c:1536][ascend][curpid:3450552,3450552][drv][event-sche][eschedDeviceOpen]The devId open success. (devId=5)
+[INFO] DRV(3450552,python):2026-12-31-11:04:10.683.906 [devmm_svm.c:157][ascend][curpid:3450552,3450552][drv][devmm][devmm_setup_device]DrvMemDeviceOpen. (devid=5)
+[INFO] DRV(3450552,python):2026-12-31-11:04:10.687.150 [devmm_virt_interface.c:462][ascend][curpid:3450552,3450552][drv][devmm][devmm_ioctl_init_process]Init_process details. (hostpid=3450552; ret=0; cnt=0)
+[INFO] DRV(3450552,python):2026-12-31-11:04:10.687.506 [drv_share_log.c:240][ascend][curpid:3450552,3450552][drv][devmm][share_log_read_in_single_module]Setup device succeeded. (logical_devid=5; devid=5; vfid=0; hostpid=3450552; devpid=8972)
+[INFO] DRV(3450552,python):2026-12-31-11:04:10.687.518 [devmm_svm.c:119][ascend][curpid:3450552,3450552][drv][devmm][devmm_set_device_info]Device info. (devid=5; dvpp_size=17179869184; support_bar_mem=1; support_dev_read_only=1; support_dev_mem_map_host=1; support_bar_huge_mem=1; allocated_by_malloc=0; host_rw_dev_ro=1)
+[INFO] DRV(3450552,python):2026-12-31-11:04:10.687.523 [devmm_svm.c:125][ascend][curpid:3450552,3450552][drv][devmm][devmm_set_device_info]Device info. (double_pgtable_offset=17592186044416; support_host_pin_pre_register=0; support_host_mem_pool=0; is_support_agent_giant_page=1; is_support_host_giant_page=1; support_remote_mmap=1; support_shmem_map_exbus=0; support_mem_host_uva=1)
+[INFO] DRV(3450552,python):2026-12-31-11:04:10.687.744 [queue_interface.c:655][ascend][curpid:3450552,3450552][drv][queuemng][queueDeviceOpen]queue open finish. (devId=5)
+[INFO] RUNTIME(3450552,python):2026-12-31-11:04:10.687.853 [raw_device.cc:534] 3450552 Init: isAddrFlat:0
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.688.893 [tsd_client.cpp:189][TsdCapabilityGet][tid:3450552] TsdCapabilityGet Begin.
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.688.903 [process_mode_manager.cpp:1021][CapabilityGet][tid:3450552] [ProcessModeManager] enter into CapabilityGet process deviceId[5] type[0].
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.688.915 [version_verify.cpp:117][SpecialFeatureCheck][tid:3450552] VersionVerify: previous type[38], supported
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.688.974 [process_mode_manager.cpp:1044][CapabilityGet][tid:3450552] [TsdClient][deviceId=5] [sessionId=1] [type=0]send capability successfully. 
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.689.286 [process_mode_msg_parse.cpp:232][PidQosMsgProc][tid:3450552] [TsdClient] PidQosMsgProc recvMsg realDeviceId[5] msgType[39] localDevId[5] rspCode[0],pidqos[1]
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.689.294 [process_mode_manager.cpp:1049][CapabilityGet][tid:3450552] [TsdClient][logicDeviceId_=5][type=0][pidQos=1][ret=0]recv capability response finished.
+[INFO] RUNTIME(3450552,python):2026-12-31-11:04:10.689.301 [engine.cc:79] 3450552 Engine: Constructor.
+[INFO] RUNTIME(3450552,python):2026-12-31-11:04:10.689.305 [stars_engine.cc:45] 3450552 StarsEngine: Constructor.
+[INFO] RUNTIME(3450552,python):2026-12-31-11:04:10.712.777 [runtime.cc:6065] 3450552 CreateReportRasThread: Start report ras thread success!
+[INFO] RUNTIME(3450552,python):2026-12-31-11:04:10.712.859 [npu_driver.cc:6929] 3450948 GetDeviceStatus: GetDeviceStatus status=1.
+[INFO] ATRACE(3450552,python):2026-12-31-11:04:10.716.565 [tracer_mgr_operate.c:66](tid:3450552) create object RUNTIME_ATRACE_DEV5_TS0 successfully, exitSave(false), noLock(false).
+[INFO] TDT(3450552,python):2026-12-31-11:04:10.716.589 [client_manager.cpp:203][SetProfilingCallback][tid:3450552] [TsdClient] set profiling callback successfully
+[INFO] GE(3450552,python):2026-12-31-11:04:10.720.597 [ge_api_v2.cc:196][status:INIT]3450552 GEInitializeImpl:GEInitialize start
+[INFO] GE(3450552,python):2026-12-31-11:04:10.720.616 [ge_api_v2.cc:210]3450552 GEInitializeImpl:[GEPERFTRACE] The time cost of GEInitialize::GEAPICheckSupportedGlobalOptions is [11] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:10.729.478 [ge_api_v2.cc:221]3450552 GEInitializeImpl:[GEPERFTRACE] The time cost of GEInitialize::CheckOptionsValid is [126] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:10.729.712 [ge_api_v2.cc:235]3450552 GEInitializeImpl:[GEPERFTRACE] The time cost of GEInitialize::ManagerInitialize is [2] micro seconds.
+[EVENT] PROFILING(3450552,python):2026-12-31-11:04:11.128.876 [msprof_callback_impl.cpp:111] >>> (tid:3450552) MsprofCtrlCallback called, type: 255
+[EVENT] PROFILING(3450552,python):2026-12-31-11:04:11.128.893 [ai_drv_dev_api.cpp:333] >>> (tid:3450552) Succeeded to DrvGetApiVersion version: 0x72418
+[INFO] GE(3450552,python):2026-12-31-11:04:11.128.962 [ge_api_v2.cc:255]3450552 GEInitializeImpl:[GEPERFTRACE] The time cost of GEInitialize::InitProfiling is [109] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:11.181.703 [ge_api_v2.cc:260]3450552 GEInitializeImpl:[GEPERFTRACE] The time cost of GEInitialize::InitPreparation is [52732] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:11.181.719 [gelib.cc:90]3450552 Initialize:[GEPERFTRACE] GE Init Start
+[INFO] RUNTIME(3450552,python):2026-12-31-11:04:11.303.312 [api_c_soc.cc:102] 3450552 rtSetSocVersion: soc version is Ascend910B3, type=5, soc type=18
+[INFO] ATRACE(3450552,python):2026-12-31-11:04:11.425.588 [tracer_mgr_operate.c:66](tid:3450552) create object GE_Init_Trace0 successfully, exitSave(true), noLock(false).
+[INFO] ATRACE(3450552,python):2026-12-31-11:04:11.425.677 [tracer_mgr_operate.c:66](tid:3450552) create object GE_Compile_Trace0 successfully, exitSave(true), noLock(false).
+[INFO] ATRACE(3450552,python):2026-12-31-11:04:11.425.748 [tracer_mgr_operate.c:66](tid:3450552) create object AutoFuse_Backend_Trace0 successfully, exitSave(true), noLock(false).
+[INFO] GE(3450552,python):2026-12-31-11:04:11.426.092 [gelib.cc:299]3450552 SystemInitialize:Infer init GELib success, device id :-1 
+[INFO] GE(3450552,python):2026-12-31-11:04:11.427.981 [dnnengine_manager.cc:129]3450552 Initialize:[GEPERFTRACE] The time cost of DNNEngineManager::Initialize[AIcoreEngine] is [0] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:11.427.993 [dnnengine_manager.cc:129]3450552 Initialize:[GEPERFTRACE] The time cost of DNNEngineManager::Initialize[DNN_HCCL] is [0] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:11.427.998 [dnnengine_manager.cc:129]3450552 Initialize:[GEPERFTRACE] The time cost of DNNEngineManager::Initialize[DNN_VM_AICPU] is [0] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:11.428.001 [dnnengine_manager.cc:129]3450552 Initialize:[GEPERFTRACE] The time cost of DNNEngineManager::Initialize[DNN_VM_AICPU_ASCEND] is [0] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:11.428.004 [dnnengine_manager.cc:129]3450552 Initialize:[GEPERFTRACE] The time cost of DNNEngineManager::Initialize[DNN_VM_AICPU_ASCEND_FFTS_PLUS] is [0] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:11.428.008 [dnnengine_manager.cc:129]3450552 Initialize:[GEPERFTRACE] The time cost of DNNEngineManager::Initialize[DNN_VM_AICPU_FFTS_PLUS] is [0] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:11.428.011 [dnnengine_manager.cc:129]3450552 Initialize:[GEPERFTRACE] The time cost of DNNEngineManager::Initialize[DNN_VM_DVPP] is [0] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:11.428.015 [dnnengine_manager.cc:129]3450552 Initialize:[GEPERFTRACE] The time cost of DNNEngineManager::Initialize[DNN_VM_GE_LOCAL] is [0] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:11.428.018 [dnnengine_manager.cc:129]3450552 Initialize:[GEPERFTRACE] The time cost of DNNEngineManager::Initialize[DNN_VM_HOST_CPU] is [0] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:11.428.021 [dnnengine_manager.cc:129]3450552 Initialize:[GEPERFTRACE] The time cost of DNNEngineManager::Initialize[DNN_VM_RTS] is [0] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:11.428.024 [dnnengine_manager.cc:129]3450552 Initialize:[GEPERFTRACE] The time cost of DNNEngineManager::Initialize[DNN_VM_RTS_FFTS_PLUS] is [0] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:11.428.027 [dnnengine_manager.cc:129]3450552 Initialize:[GEPERFTRACE] The time cost of DNNEngineManager::Initialize[DSAEngine] is [0] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:11.428.030 [dnnengine_manager.cc:129]3450552 Initialize:[GEPERFTRACE] The time cost of DNNEngineManager::Initialize[VectorEngine] is [0] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:11.428.033 [dnnengine_manager.cc:129]3450552 Initialize:[GEPERFTRACE] The time cost of DNNEngineManager::Initialize[ffts_plus] is [0] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:11.428.970 [ge_call_wrapper.h:109]3450552 ~FuncPerfScope:[GEPERFTRACE] The time cost of OpTilingManager::LoadSo is [310] micro seconds.
+[INFO] ATRACE(3450552,python):2026-12-31-11:04:11.536.900 [tracer_mgr_operate.c:66](tid:3450552) create object FE_Global_Trace successfully, exitSave(false), noLock(false).
+[INFO] ATRACE(3450552,python):2026-12-31-11:04:11.536.970 [tracer_mgr_operate.c:66](tid:3450552) create object FE_Statistics_Trace successfully, exitSave(false), noLock(false).
+[INFO] TUNE(3450552,python):2026-12-31-11:04:11.545.501 [cann_kb_pyfunc_mgr.cpp:72][CANNKB][Tid:3450552]"CannKbPyfuncMgr: Enter PyObjectInit, reference_ is 0!"
+[INFO] TUNE(3450552,python):2026-12-31-11:04:11.545.517 [handle_manager.cpp:115][CANNKB][Tid:3450552]"Start to run init functions to load dynamic python lib!"
+[INFO] TUNE(3450552,python):2026-12-31-11:04:11.545.586 [handle_manager.cpp:407][CANNKB][Tid:3450552]"Init functions of loading dynamic python lib end!"
+[INFO] TUNE(3450552,python):2026-12-31-11:04:11.545.590 [cann_kb_pyfunc_mgr.cpp:24][CANNKB][Tid:3450552]"CANN_KB_Py has already been initialized."
+[INFO] TUNE(3450552,python):2026-12-31-11:04:13.882.033 [cann_kb_pyfunc_mgr.cpp:117][CANNKB][Tid:3450552]"CannKbPyfuncMgr: Run PyObjectInit successfully!"
+[INFO] HCCL(3450552,python):2026-12-31-11:04:15.322.441 [../../../../../compiler/engines/hccl_engine/hcom_graph_adaptor/ge_plugin/plugin_manager.cc:42] [3450552]hcom running normal mode.
+[INFO] HCCL(3450552,python):2026-12-31-11:04:15.322.576 [hcom_common.cc:233] [3450552][HcomTopoInfoRegCallback] size of groupRankNumMap is 0
+[INFO] GE(3450552,python):2026-12-31-11:04:15.322.981 [ops_kernel_manager.cc:155]3450552 InitOpKernelInfoStores:[GEPERFTRACE] The time cost of InitOpKernelInfoStores::Initialize[AIcoreEngine] is [0] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.323.068 [ops_kernel_manager.cc:155]3450552 InitOpKernelInfoStores:[GEPERFTRACE] The time cost of InitOpKernelInfoStores::Initialize[DNN_VM_GE_LOCAL_OP_STORE] is [55] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.330.427 [ops_kernel_manager.cc:155]3450552 InitOpKernelInfoStores:[GEPERFTRACE] The time cost of InitOpKernelInfoStores::Initialize[DNN_VM_HOST_CPU_OP_STORE] is [7350] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.330.469 [ops_kernel_manager.cc:155]3450552 InitOpKernelInfoStores:[GEPERFTRACE] The time cost of InitOpKernelInfoStores::Initialize[DNN_VM_RTS_FFTS_PLUS_OP_STORE] is [30] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.330.504 [ops_kernel_manager.cc:155]3450552 InitOpKernelInfoStores:[GEPERFTRACE] The time cost of InitOpKernelInfoStores::Initialize[DNN_VM_RTS_OP_STORE] is [30] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.330.509 [ops_kernel_manager.cc:155]3450552 InitOpKernelInfoStores:[GEPERFTRACE] The time cost of InitOpKernelInfoStores::Initialize[DSAEngine] is [1] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.351.454 [ops_kernel_manager.cc:155]3450552 InitOpKernelInfoStores:[GEPERFTRACE] The time cost of InitOpKernelInfoStores::Initialize[aicpu_ascend_kernel] is [20935] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.436.886 [ops_kernel_manager.cc:155]3450552 InitOpKernelInfoStores:[GEPERFTRACE] The time cost of InitOpKernelInfoStores::Initialize[aicpu_tf_kernel] is [85406] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.441.338 [ops_kernel_manager.cc:155]3450552 InitOpKernelInfoStores:[GEPERFTRACE] The time cost of InitOpKernelInfoStores::Initialize[dvpp_ops_kernel] is [4422] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.441.355 [ops_kernel_manager.cc:155]3450552 InitOpKernelInfoStores:[GEPERFTRACE] The time cost of InitOpKernelInfoStores::Initialize[ops_kernel_info_hccl] is [1] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.441.361 [ge_call_wrapper.h:109]3450552 ~FuncPerfScope:[GEPERFTRACE] The time cost of OpsKernelManager::InitOpKernelInfoStores is [118383] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.442.503 [ops_kernel_manager.cc:176]3450552 InitOpsKernelInfo:[GEPERFTRACE] The time cost of InitOpsKernelInfo::GetAllOpsKernelInfo[AIcoreEngine] is [1132] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.443.364 [ops_kernel_manager.cc:176]3450552 InitOpsKernelInfo:[GEPERFTRACE] The time cost of InitOpsKernelInfo::GetAllOpsKernelInfo[DNN_VM_GE_LOCAL_OP_STORE] is [24] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.443.459 [ops_kernel_manager.cc:176]3450552 InitOpsKernelInfo:[GEPERFTRACE] The time cost of InitOpsKernelInfo::GetAllOpsKernelInfo[DNN_VM_HOST_CPU_OP_STORE] is [28] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.443.526 [ops_kernel_manager.cc:176]3450552 InitOpsKernelInfo:[GEPERFTRACE] The time cost of InitOpsKernelInfo::GetAllOpsKernelInfo[DNN_VM_RTS_FFTS_PLUS_OP_STORE] is [6] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.443.548 [ops_kernel_manager.cc:176]3450552 InitOpsKernelInfo:[GEPERFTRACE] The time cost of InitOpsKernelInfo::GetAllOpsKernelInfo[DNN_VM_RTS_OP_STORE] is [10] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.443.585 [ops_kernel_manager.cc:176]3450552 InitOpsKernelInfo:[GEPERFTRACE] The time cost of InitOpsKernelInfo::GetAllOpsKernelInfo[DSAEngine] is [11] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.443.671 [ops_kernel_manager.cc:176]3450552 InitOpsKernelInfo:[GEPERFTRACE] The time cost of InitOpsKernelInfo::GetAllOpsKernelInfo[aicpu_ascend_kernel] is [76] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.444.033 [ops_kernel_manager.cc:176]3450552 InitOpsKernelInfo:[GEPERFTRACE] The time cost of InitOpsKernelInfo::GetAllOpsKernelInfo[aicpu_tf_kernel] is [200] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.444.496 [ops_kernel_manager.cc:176]3450552 InitOpsKernelInfo:[GEPERFTRACE] The time cost of InitOpsKernelInfo::GetAllOpsKernelInfo[dvpp_ops_kernel] is [12] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.444.588 [ops_kernel_manager.cc:176]3450552 InitOpsKernelInfo:[GEPERFTRACE] The time cost of InitOpsKernelInfo::GetAllOpsKernelInfo[ops_kernel_info_hccl] is [66] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.445.271 [ge_call_wrapper.h:109]3450552 ~FuncPerfScope:[GEPERFTRACE] The time cost of OpsKernelManager::InitOpsKernelInfo is [3902] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.757.343 [ops_kernel_manager.cc:251]3450552 InitGraphOptimizers:[GEPERFTRACE] The time cost of InitGraphOptimizers::Initialize[AIcoreEngine] is [312048] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.757.833 [ops_kernel_manager.cc:251]3450552 InitGraphOptimizers:[GEPERFTRACE] The time cost of InitGraphOptimizers::Initialize[DNN_VM_HOST_CPU_OPTIMIZER] is [465] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.757.852 [ops_kernel_manager.cc:251]3450552 InitGraphOptimizers:[GEPERFTRACE] The time cost of InitGraphOptimizers::Initialize[DNN_VM_RTS_FFTS_PLUS_GRAPH_OPTIMIZER_STORE] is [0] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.757.864 [ops_kernel_manager.cc:251]3450552 InitGraphOptimizers:[GEPERFTRACE] The time cost of InitGraphOptimizers::Initialize[DNN_VM_RTS_GRAPH_OPTIMIZER_STORE] is [0] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.757.870 [ops_kernel_manager.cc:251]3450552 InitGraphOptimizers:[GEPERFTRACE] The time cost of InitGraphOptimizers::Initialize[DSAEngine] is [0] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.758.473 [ops_kernel_manager.cc:251]3450552 InitGraphOptimizers:[GEPERFTRACE] The time cost of InitGraphOptimizers::Initialize[aicpu_ascend_optimizer] is [597] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.760.007 [ops_kernel_manager.cc:251]3450552 InitGraphOptimizers:[GEPERFTRACE] The time cost of InitGraphOptimizers::Initialize[aicpu_tf_optimizer] is [1523] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.760.035 [ops_kernel_manager.cc:251]3450552 InitGraphOptimizers:[GEPERFTRACE] The time cost of InitGraphOptimizers::Initialize[dvpp_graph_optimizer] is [4] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.760.043 [ops_kernel_manager.cc:251]3450552 InitGraphOptimizers:[GEPERFTRACE] The time cost of InitGraphOptimizers::Initialize[ge_local_graph_optimizer] is [0] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.760.057 [ops_kernel_manager.cc:251]3450552 InitGraphOptimizers:[GEPERFTRACE] The time cost of InitGraphOptimizers::Initialize[hccl_alltoallvc_fusion_optimizer] is [0] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.760.073 [ops_kernel_manager.cc:251]3450552 InitGraphOptimizers:[GEPERFTRACE] The time cost of InitGraphOptimizers::Initialize[hccl_graph_optimizer] is [5] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.760.078 [ge_call_wrapper.h:109]3450552 ~FuncPerfScope:[GEPERFTRACE] The time cost of OpsKernelManager::InitGraphOptimizers is [314797] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.760.085 [ops_kernel_manager.cc:371]3450552 ClassifyGraphOptimizers:[GEPERFTRACE] The time cost of ClassifyGraphOptimizers::GetAttributes[AIcoreEngine] is [2] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.760.092 [ops_kernel_manager.cc:371]3450552 ClassifyGraphOptimizers:[GEPERFTRACE] The time cost of ClassifyGraphOptimizers::GetAttributes[DNN_VM_HOST_CPU_OPTIMIZER] is [1] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.760.097 [ops_kernel_manager.cc:371]3450552 ClassifyGraphOptimizers:[GEPERFTRACE] The time cost of ClassifyGraphOptimizers::GetAttributes[DNN_VM_RTS_FFTS_PLUS_GRAPH_OPTIMIZER_STORE] is [1] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.760.102 [ops_kernel_manager.cc:371]3450552 ClassifyGraphOptimizers:[GEPERFTRACE] The time cost of ClassifyGraphOptimizers::GetAttributes[DNN_VM_RTS_GRAPH_OPTIMIZER_STORE] is [1] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.760.106 [ops_kernel_manager.cc:371]3450552 ClassifyGraphOptimizers:[GEPERFTRACE] The time cost of ClassifyGraphOptimizers::GetAttributes[DSAEngine] is [1] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.760.110 [ops_kernel_manager.cc:371]3450552 ClassifyGraphOptimizers:[GEPERFTRACE] The time cost of ClassifyGraphOptimizers::GetAttributes[aicpu_ascend_optimizer] is [0] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.760.113 [ops_kernel_manager.cc:371]3450552 ClassifyGraphOptimizers:[GEPERFTRACE] The time cost of ClassifyGraphOptimizers::GetAttributes[aicpu_tf_optimizer] is [0] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.760.116 [ops_kernel_manager.cc:371]3450552 ClassifyGraphOptimizers:[GEPERFTRACE] The time cost of ClassifyGraphOptimizers::GetAttributes[dvpp_graph_optimizer] is [0] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.760.119 [ops_kernel_manager.cc:371]3450552 ClassifyGraphOptimizers:[GEPERFTRACE] The time cost of ClassifyGraphOptimizers::GetAttributes[ge_local_graph_optimizer] is [0] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.760.123 [ops_kernel_manager.cc:371]3450552 ClassifyGraphOptimizers:[GEPERFTRACE] The time cost of ClassifyGraphOptimizers::GetAttributes[hccl_alltoallvc_fusion_optimizer] is [0] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.760.126 [ops_kernel_manager.cc:371]3450552 ClassifyGraphOptimizers:[GEPERFTRACE] The time cost of ClassifyGraphOptimizers::GetAttributes[hccl_graph_optimizer] is [1] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.760.129 [ge_call_wrapper.h:109]3450552 ~FuncPerfScope:[GEPERFTRACE] The time cost of OpsKernelManager::ClassifyGraphOptimizers is [46] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.762.746 [ge_call_wrapper.h:109]3450552 ~FuncPerfScope:[GEPERFTRACE] The time cost of ReadProtoFromText::/usr/local/Ascend/cann-8.5.2/aarch64-linux/lib64/plugin/opskernel/optimizer_priority.pbtxt is [2352] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.762.785 [ge_call_wrapper.h:109]3450552 ~FuncPerfScope:[GEPERFTRACE] The time cost of OpsKernelManager::InitGraphOptimizerPriority is [2651] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.772.307 [ge_api_v2.cc:265]3450552 GEInitializeImpl:[GEPERFTRACE] The time cost of GEInitialize::GELibInitialize is [4590587] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.772.351 [ge_api_v2.cc:280]3450552 GEInitializeImpl:[GEPERFTRACE] The time cost of InnerInitialize::GeSessionManagerInitialize is [23] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.772.378 [ge_api_v2.cc:296]3450552 GEInitializeImpl:[GEPERFTRACE] The time cost of GeExecutor::Initialize is [21] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.772.402 [ge_api_v2.cc:299]3450552 GEInitializeImpl:[GEPERFTRACE] The time cost of InitializeExecutionRuntime is [19] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.772.406 [ge_api_v2.cc:305][status:STOP]3450552 GEInitializeImpl:GEInitialize finished
+[INFO] GE(3450552,python):2026-12-31-11:04:15.772.409 [ge_api_v2.cc:306]3450552 GEInitializeImpl:[GEPERFTRACE] The time cost of GEInitialize::All is [5051813] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.776.820 [process_node_engine_manager.cc:63]3450552 Initialize:[GEPERFTRACE] The time cost of ProcessNodeEngineManager::Initialize[HOST_CPU] is [1] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.776.866 [process_node_engine_manager.cc:63]3450552 Initialize:[GEPERFTRACE] The time cost of ProcessNodeEngineManager::Initialize[NPU] is [27] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.776.871 [process_node_engine_manager.cc:63]3450552 Initialize:[GEPERFTRACE] The time cost of ProcessNodeEngineManager::Initialize[UDF] is [0] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:15.776.906 [ge_api.cc:188]3450552 GEInitialize:[GEPERFTRACE] The time cost of InnerInitialize::SessionManagerInitialize is [22] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:45.212.241 [graph_var_manager.cc:1580]3452835 SetAllMemoryMaxValue:The graph_mem_max_size is 27917287424 and the var_mem_max_size is 5368709120
+[INFO] GE(3450552,python):2026-12-31-11:04:45.212.303 [graph_manager.cc:1191]3452835 PreRun:PreRun start: graph node size 5, session id 0, graph id 0, graph name online.
+[INFO] GE(3450552,python):2026-12-31-11:04:45.215.417 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of ForPass is [2] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:45.215.784 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of SplitVariableIntoSubgraphPass is [1] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:45.221.179 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of AssertPass is [1] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:45.221.188 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of SwitchDeadBranchElimination is [5] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:45.221.192 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of CondRemovePass is [7] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:45.221.196 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of MergePass is [2] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:45.221.200 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of InferShapePass is [525] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:45.221.203 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of ReplaceWithEmptyConstPass is [39] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:45.221.205 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of SplitShapeNPass is [3] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:45.221.208 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of DimensionComputePass is [123] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:45.221.211 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of ConstantClipPass is [0] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:45.221.213 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of ConstantFoldingPass is [27] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:45.221.216 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of InferValueRangePass is [10] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.082.438 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of AssertPass is [3] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.082.472 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of SwitchDeadBranchElimination is [4] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.082.476 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of CondRemovePass is [7] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.082.480 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of MergePass is [3] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.082.483 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of InferShapePass is [567] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.082.486 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of ReplaceWithEmptyConstPass is [27] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.082.489 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of SplitShapeNPass is [1] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.082.492 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of DimensionComputePass is [14] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.082.495 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of ConstantClipPass is [1] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.082.497 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of ConstantFoldingPass is [33] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.082.500 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of InferValueRangePass is [5] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.180 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of AssertPass is [2] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.191 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of SwitchDeadBranchElimination is [3] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.195 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of CondRemovePass is [3] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.198 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of MergePass is [3] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.202 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of InferShapePass is [476] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.205 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of ReplaceWithEmptyConstPass is [14] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.207 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of SplitShapeNPass is [2] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.227 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of DimensionComputePass is [9] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.231 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of ConstantClipPass is [4] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.234 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of ConstantFoldingPass is [13] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.237 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of InferValueRangePass is [5] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.252 [graph_prepare.cc:2106]3452835 PrepareDynShape:[GEPERFTRACE] The time cost of Prepare::FormatAndShapeProcess is [1233] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.373 [graph_prepare.cc:2109]3452835 PrepareDynShape:[GEPERFTRACE] The time cost of Prepare::CtrlFlowPreProcess is [26] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.383 [graph_prepare.cc:2110]3452835 PrepareDynShape:[GEPERFTRACE] The time cost of Prepare::multibatch::GetDynamicOutputShape is [2] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.418 [graph_prepare.cc:2111]3452835 PrepareDynShape:[GEPERFTRACE] The time cost of Prepare::InsertAippOpUtil::Instance().UpdateDataNodeByAipp is [30] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.424 [graph_prepare.cc:2112]3452835 PrepareDynShape:[GEPERFTRACE] The time cost of Prepare::SaveOriginalGraphToOmModel is [1] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.823 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of EnterPass is [3] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.829 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of CondPass is [2] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.832 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of PrintOpPass is [1] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.835 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of NoUseReshapeRemovePass is [3] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.838 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of DropOutPass is [1] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.840 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of AssertPass is [0] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.843 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of UnchangedTransposeRemovePass is [2] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.846 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of UnusedConstPass is [1] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.849 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of StopGradientPass is [1] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.852 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of PreventGradientPass is [2] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.855 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of PlaceholderWithDefaultPass is [2] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.858 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of SnapshotPass is [2] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.860 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of GuaranteeConstPass is [1] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.863 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of VarIsInitializedOpPass is [9] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.879 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of ParallelConcatStartOpPass is [0] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.882 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of IdentityPass is [3] micro seconds, call count is [5]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.086.996 [graph_prepare.cc:2113]3452835 PrepareDynShape:[GEPERFTRACE] The time cost of Prepare::PrepareOptimize is [568] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.126.574 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of EnterPass is [3] micro seconds, call count is [9]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.126.593 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of AddNPass is [4] micro seconds, call count is [9]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.126.598 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of SwitchDeadBranchElimination is [3] micro seconds, call count is [9]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.126.602 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of SwitchLogicRemovePass is [4] micro seconds, call count is [9]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.126.605 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of MergePass is [3] micro seconds, call count is [9]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.126.609 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of CastRemovePass is [68] micro seconds, call count is [9]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.126.612 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of TransposeTransDataPass is [5] micro seconds, call count is [9]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.126.615 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of ReshapeRemovePass is [4] micro seconds, call count is [9]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.126.617 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of TransOpSymmetryEliminationPass is [23] micro seconds, call count is [9]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.126.621 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of TransOpNearbyAllreduceFusionPass is [2] micro seconds, call count is [9]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.126.624 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of ReplaceWithEmptyConstPass is [24] micro seconds, call count is [9]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.126.627 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of DimensionComputePass is [102] micro seconds, call count is [9]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.126.630 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of ConstantClipPass is [5] micro seconds, call count is [9]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.126.632 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of ConstantFoldingPass is [29] micro seconds, call count is [9]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.126.635 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of DimensionAdjustPass is [14] micro seconds, call count is [9]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.126.638 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of UselessControlOutRemovePass is [2] micro seconds, call count is [9]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.126.641 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of Dim1TransposeToSqueezePass is [467] micro seconds, call count is [9]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.126.650 [graph_manager.cc:3061]3452835 OptimizeStage1:[GEPERFTRACE] The time cost of extern constant folding is [0] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.126.937 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of IdentityPass is [3] micro seconds, call count is [9]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.132.107 [dnnengine_manager.cc:224]3452835 LogCheckSupportCost:The time cost of AIcoreEngine::CheckSupported is [5591] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.132.117 [dnnengine_manager.cc:224]3452835 LogCheckSupportCost:The time cost of DNN_VM_GE_LOCAL_OP_STORE::CheckSupported is [652] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.132.121 [dnnengine_manager.cc:224]3452835 LogCheckSupportCost:The time cost of DNN_VM_RTS_OP_STORE::CheckSupported is [56] micro seconds.
+[INFO] ATRACE(3450552,python):2026-12-31-11:04:53.134.352 [tracer_mgr_operate.c:66](tid:3454072) create object FE_CompileTd_4 successfully, exitSave(false), noLock(false).
+[INFO] GE(3450552,python):2026-12-31-11:04:53.332.945 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of ConstantFoldingPass is [38] micro seconds, call count is [9]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.332.964 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of ReshapeRemovePass is [3] micro seconds, call count is [9]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.332.968 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of CondRemovePass is [5] micro seconds, call count is [9]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.332.972 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of AssignRemovePass is [21] micro seconds, call count is [9]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.332.975 [base_pass.cc:338]3452835 Run:[GEPERFTRACE] The time cost of DimensionAdjustPass is [30] micro seconds, call count is [9]
+[INFO] GE(3450552,python):2026-12-31-11:04:53.333.263 [graph_manager.cc:3262]3452835 OptimizeStage2:[GEPERFTRACE] The time cost of BufferPoolMemoryPass::pass_manager.Run is [5] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.333.330 [graph_manager.cc:3274]3452835 OptimizeStage2:[GEPERFTRACE] The time cost of ConcatNotaskPass::concat_no_task_manager.Run is [5] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.335.540 [graph_manager.cc:3299]3452835 MemConflictProc:[GEPERFTRACE] The time cost of SetFftsPlusAttrPass::last_passes.Run is [8] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.336.057 [ge_call_wrapper.h:109]3452835 ~FuncPerfScope:[GEPERFTRACE] The time cost of GraphMemoryAssigner::AssignVarMemory is [10] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.337.703 [task_generator.cc:773]3452835 GenerateTask:[GEPERFTRACE] The time cost of TaskGenerator::PrepareForGenerateTask is [80] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.340.184 [task_generator.cc:782]3452835 GenerateTask:[GEPERFTRACE] The time cost of TaskGenerator::GenerateTaskForNodes is [2467] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.340.193 [task_generator.cc:1009]3452835 GetTaskInfo:[GEPERFTRACE] The time cost of TaskGenerator::GenerateTask is [2572] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.340.378 [task_generator.cc:1092]3452835 GenModelTaskDef:[GEPERFTRACE] The time cost of TaskGenerator::AddModelTaskToModel is [36] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.350.565 [ge_call_wrapper.h:109]3452835 ~FuncPerfScope:[GEPERFTRACE] The time cost of GraphBuilder::Build is [14525] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.351.110 [graph_manager.cc:1212]3452835 PreRun:[GEPERFTRACE] GE PreRun End
+[INFO] GE(3450552,python):2026-12-31-11:04:53.378.156 [model_converter.cc:488]3452835 CollectAndReserveStreamResource:Model online require reusable stream num is 1, attached stream num is 0, event num is 0, notify num is 0.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.391.780 [graph_converter.cc:870]3452835 ConvertComputeGraphToExecuteGraph:[GEPERFTRACE] The time cost of ConvertComputeGraphToExecuteGraph::CreateMainNode is [12776] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.392.009 [base_optimizer.cc:76]3452835 Run:[GEPERFTRACE] The time cost of ZeroCopy is [204] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.394.127 [base_optimizer.cc:76]3452835 Run:[GEPERFTRACE] The time cost of CEM is [2108] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.394.589 [copy_flow_launch_fuse.cc:528]3452835 Run:[GEPERFTRACE] The time cost of Pass::CopyFlowLaunchFuse is [451] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.394.598 [base_optimizer.cc:76]3452835 Run:[GEPERFTRACE] The time cost of CopyFlowLaunch is [463] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.394.756 [base_optimizer.cc:76]3452835 Run:[GEPERFTRACE] The time cost of TrustOutTensor is [153] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.395.278 [base_optimizer.cc:76]3452835 Run:[GEPERFTRACE] The time cost of CEM is [427] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.395.364 [copy_flow_launch_fuse.cc:528]3452835 Run:[GEPERFTRACE] The time cost of Pass::CopyFlowLaunchFuse is [77] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.395.598 [copy_flow_launch_fuse.cc:528]3452835 Run:[GEPERFTRACE] The time cost of Pass::CopyFlowLaunchFuse is [49] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.395.640 [graph_converter.cc:886]3452835 ConvertComputeGraphToExecuteGraph:[GEPERFTRACE] The time cost of ConvertComputeGraphToExecuteGraph::RunAllPass is [3843] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.396.068 [graph_converter.cc:890]3452835 ConvertComputeGraphToExecuteGraph:[GEPERFTRACE] The time cost of ConvertComputeGraphToExecuteGraph::TopologicalSorting is [421] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.396.292 [graph_converter.cc:898]3452835 ConvertComputeGraphToExecuteGraph:[GEPERFTRACE] The time cost of ConvertComputeGraphToExecuteGraph::CalculatePriority is [192] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.398.063 [graph_converter.cc:902]3452835 ConvertComputeGraphToExecuteGraph:[GEPERFTRACE] The time cost of ConvertComputeGraphToExecuteGraph::AppendGraphLevelData is [1764] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.398.088 [graph_converter.cc:907]3452835 ConvertComputeGraphToExecuteGraph:[GEPERFTRACE] The time cost of ConvertComputeGraphToExecuteGraph::All is [19382] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.398.752 [scalable_config.cc:74]3452835 ScalableConfig:device total max size: 65452113920, page_mem_size_total_threshold: 62179508224, uncacheable_size_threshold: 34359738368
+[INFO] GE(3450552,python):2026-12-31-11:04:53.423.575 [model_v2_executor_builder.cc:98]3452835 Build:[GEPERFTRACE] The time cost of ModelV2ExecutorBuilderBuild::UpdateEquivalentEdges is [1524] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.423.655 [model_v2_executor_builder.cc:101]3452835 Build:[GEPERFTRACE] The time cost of ModelV2ExecutorBuilderBuild::AllocRootGraphAnyValues is [66] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.423.703 [model_v2_executor_builder.cc:105]3452835 Build:[GEPERFTRACE] The time cost of ModelV2ExecutorBuilderBuild::ReadInBuffer is [44] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.423.723 [model_v2_executor_builder.cc:110]3452835 Build:[GEPERFTRACE] The time cost of ModelV2ExecutorBuilderBuild::ReadInComputeNodeInfo is [15] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.423.801 [model_v2_executor_builder.cc:115]3452835 Build:[GEPERFTRACE] The time cost of ModelV2ExecutorBuilderBuild::ReadInKernelExtendInfo is [74] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.423.834 [model_v2_executor_builder.cc:120]3452835 Build:[GEPERFTRACE] The time cost of ModelV2ExecutorBuilderBuild::ReadInModelDesc is [29] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.426.695 [model_v2_executor_builder.cc:140]3452835 Build:[GEPERFTRACE] The time cost of ModelV2ExecutorBuilderBuild::BuildGraph is [2856] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.426.846 [model_v2_executor_builder.cc:156]3452835 Build:[GEPERFTRACE] The time cost of ModelV2ExecutorBuilderBuild::SubscribersSchedulerInit is [100] micro seconds.
+[INFO] GE(3450552,python):2026-12-31-11:04:53.426.852 [model_v2_executor_builder.cc:157]3452835 Build:[GEPERFTRACE] The time cost of ModelV2ExecutorBuilderBuild::All is [4816] micro seconds.
+[INFO] RUNTIME(3450552,python):2026-12-31-11:14:12.573.775 [context.cc:246] 3450948 TryToRecycleProgPool: recycle prog pool
+[INFO] RUNTIME(3450552,python):2026-12-31-11:14:12.574.550 [raw_device.cc:379] 3450948 TryToRecycleModulesPool: recycle raw dev pool
+[INFO] RUNTIME(3450552,python):2026-12-31-11:24:13.440.000 [context.cc:246] 3450948 TryToRecycleProgPool: recycle prog pool
+[INFO] RUNTIME(3450552,python):2026-12-31-11:24:13.440.349 [raw_device.cc:379] 3450948 TryToRecycleModulesPool: recycle raw dev pool
+[INFO] RUNTIME(3450552,python):2026-12-31-11:34:14.299.820 [context.cc:246] 3450948 TryToRecycleProgPool: recycle prog pool
+[INFO] RUNTIME(3450552,python):2026-12-31-11:34:14.300.161 [raw_device.cc:379] 3450948 TryToRecycleModulesPool: recycle raw dev pool
+[INFO] RUNTIME(3450552,python):2026-12-31-11:44:15.159.795 [context.cc:246] 3450948 TryToRecycleProgPool: recycle prog pool
+[INFO] RUNTIME(3450552,python):2026-12-31-11:44:15.160.202 [raw_device.cc:379] 3450948 TryToRecycleModulesPool: recycle raw dev pool
+[INFO] RUNTIME(3450552,python):2026-12-31-11:54:16.032.014 [context.cc:246] 3450948 TryToRecycleProgPool: recycle prog pool
+[INFO] RUNTIME(3450552,python):2026-12-31-11:54:16.032.310 [raw_device.cc:379] 3450948 TryToRecycleModulesPool: recycle raw dev pool
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.404 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_MALLOC_FREE, applyTotal = 43, applySucc = 43, releaseTotal = 32, releaseSucc = 32
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.437 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_MALLOC_FREE_HOST, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.451 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_CONTEXT, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.455 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_SET_RESET_DEVICE, applyTotal = 2, applySucc = 2, releaseTotal = 1, releaseSucc = 1
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.472 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_EVENT, applyTotal = 19548, applySucc = 19548, releaseTotal = 19548, releaseSucc = 19548
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.487 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_STREAM, applyTotal = 2, applySucc = 2, releaseTotal = 1, releaseSucc = 1
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.491 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_DVPP_MALLOC_FREE, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.502 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_RECORD_RESET_EVENT, applyTotal = 19548, applySucc = 19548, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.505 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_DATA_BUFFER, applyTotal = 5792, applySucc = 5792, releaseTotal = 5792, releaseSucc = 5792
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.508 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_TENSOR_DESC, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.511 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_DESC, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.514 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_DATASET, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.517 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_LOAD_UNLOAD_MODEL, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.520 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_AIPP, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.523 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_ATTR, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.525 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_HANDLE, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.528 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_DVPP_CHANNEL_DESC, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.531 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_DVPP_PIC_DESC, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.533 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_DVPP_ROI_CONFIG, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.536 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_DVPP_RESIZE_CONFIG, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.539 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_DVPP_JPEGE_CONFIG, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.541 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_VDEC_CHANNEL_DESC, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.544 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_VENC_CHANNEL_DESC, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.547 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_DVPP_STREAM_DESC, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.549 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_VDEC_FRAME_CONFIG, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.552 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_VENC_FRAME_CONFIG, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.554 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_DVPP_CHANNEL, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.557 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_VDEC_CHANNEL, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.560 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_VENC_CHANNEL, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.567 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_DVPP_BATCH_PIC_DESC, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.570 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_GROUP_INFO, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.573 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_PROF_CONFIG, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.576 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_PROF_SUB_CONFIG, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.578 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_MODEL_CONFIG, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.581 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_QUEUE_ID, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.583 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_QUEUE_ATTR, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.586 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_QUEUE_ROUTE, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.588 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_QUEUE_ROUTE_LIST, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.591 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_QUEUE_ROUTE_QUERY, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.593 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_MBUF, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.604 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_GRAPH_DUMP_OPTION, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.606 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_ALLOCATOR_DESC, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.609 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_CREATE_DESTROY_ALLOCATOR_BINARY_DESC, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.612 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_RESERVE_RELEASE_MEMORY_ADDRESS, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.614 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_MALLOC_FREE_PHYSICAL_MEMORY, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.617 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_MAP_UNMAP_MEMORY, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[INFO] ASCENDCL(3450552,python):2026-12-31-12:02:21.613.619 [resource_statistics.cpp:113]3450552 TraverseStatistics: The ResourceType:ACL_STATISTICS_LOAD_UNLOAD_BINARY, applyTotal = 0, applySucc = 0, releaseTotal = 0, releaseSucc = 0
+[EVENT] PROFILING(3450552,python):2026-12-31-12:02:21.613.641 [msprof_callback_impl.cpp:111] >>> (tid:3450552) MsprofCtrlCallback called, type: 3
+[EVENT] PROFILING(3450552,python):2026-12-31-12:02:21.613.666 [ai_drv_dev_api.cpp:333] >>> (tid:3450552) Succeeded to DrvGetApiVersion version: 0x72418
+[INFO] GE(3450552,python):2026-12-31-12:02:21.613.889 [ge_api_v2.cc:348][status:INIT]3450552 GEFinalizeV2:GEFinalize start
+[EVENT] PROFILING(3450552,python):2026-12-31-12:02:21.613.915 [msprof_callback_impl.cpp:111] >>> (tid:3450552) MsprofCtrlCallback called, type: 3
+[EVENT] PROFILING(3450552,python):2026-12-31-12:02:21.613.918 [ai_drv_dev_api.cpp:333] >>> (tid:3450552) Succeeded to DrvGetApiVersion version: 0x72418
+[INFO] GE(3450552,python):2026-12-31-12:02:21.647.676 [execution_runtime.cc:71]3450552 FinalizeExecutionRuntime:Execution runtime finalize begin.
+[INFO] GE(3450552,python):2026-12-31-12:02:21.647.705 [execution_runtime.cc:83]3450552 FinalizeExecutionRuntime:Execution runtime finalized.
+[INFO] TUNE(3450552,python):2026-12-31-12:02:22.225.658 [cann_kb_pyfunc_mgr.cpp:127][CANNKB][Tid:3450552]"CannKbPyfuncMgr: enter PyObjectDeinit function, reference_[1]"
+[INFO] TUNE(3450552,python):2026-12-31-12:02:22.225.687 [cann_kb_pyfunc_mgr.cpp:138][CANNKB][Tid:3450552]"CannKbPyfuncMgr: PyObjectDeinit function end successfully!"
+[INFO] ATRACE(3450552,python):2026-12-31-12:02:22.232.517 [tracer_mgr_operate.c:248](tid:3450552) destroy object FE_Global_Trace, exitSave(false).
+[INFO] ATRACE(3450552,python):2026-12-31-12:02:22.232.527 [tracer_mgr_operate.c:248](tid:3450552) destroy object FE_Statistics_Trace, exitSave(false).
+[INFO] ATRACE(3450552,python):2026-12-31-12:02:22.233.162 [tracer_mgr_operate.c:248](tid:3450552) destroy object FE_CompileTd_4, exitSave(false).
+[INFO] GE(3450552,python):2026-12-31-12:02:22.238.466 [gelib.cc:316]3450552 SystemFinalize:Infer finalize GELib success.
+[INFO] GE(3450552,python):2026-12-31-12:02:22.402.900 [ge_api_v2.cc:389][status:STOP]3450552 GEFinalizeV2:GEFinalize finished
+[INFO] DRV(3450552,python):2026-12-31-12:02:22.903.872 [drv_share_log.c:240][ascend][curpid:3450552,3450552][drv][hdc][share_log_read_in_single_module]Server destroy success. (dev_id=0; fid=0; service="service_dump"; pid=3450552)
+[INFO] DRV(3450552,python):2026-12-31-12:02:22.903.927 [drv_share_log.c:240][ascend][curpid:3450552,3450552][drv][hdc][share_log_read_in_single_module]Server destroy success. (dev_id=1; fid=0; service="service_dump"; pid=3450552)
+[INFO] DRV(3450552,python):2026-12-31-12:02:22.903.942 [drv_share_log.c:240][ascend][curpid:3450552,3450552][drv][hdc][share_log_read_in_single_module]Server destroy success. (dev_id=2; fid=0; service="service_dump"; pid=3450552)
+[INFO] DRV(3450552,python):2026-12-31-12:02:22.903.957 [drv_share_log.c:240][ascend][curpid:3450552,3450552][drv][hdc][share_log_read_in_single_module]Server destroy success. (dev_id=3; fid=0; service="service_dump"; pid=3450552)
+[INFO] DRV(3450552,python):2026-12-31-12:02:22.903.972 [drv_share_log.c:240][ascend][curpid:3450552,3450552][drv][hdc][share_log_read_in_single_module]Server destroy success. (dev_id=4; fid=0; service="service_dump"; pid=3450552)
+[INFO] DRV(3450552,python):2026-12-31-12:02:22.903.985 [drv_share_log.c:240][ascend][curpid:3450552,3450552][drv][hdc][share_log_read_in_single_module]Server destroy success. (dev_id=5; fid=0; service="service_dump"; pid=3450552)
+[INFO] DRV(3450552,python):2026-12-31-12:02:22.903.999 [drv_share_log.c:240][ascend][curpid:3450552,3450552][drv][hdc][share_log_read_in_single_module]Server destroy success. (dev_id=6; fid=0; service="service_dump"; pid=3450552)
+[INFO] DRV(3450552,python):2026-12-31-12:02:22.904.014 [drv_share_log.c:240][ascend][curpid:3450552,3450552][drv][hdc][share_log_read_in_single_module]Server destroy success. (dev_id=7; fid=0; service="service_dump"; pid=3450552)
+[INFO] ATRACE(3450552,python):2026-12-31-12:02:26.724.609 [tracer_mgr_operate.c:66](tid:3450552) create object GE_Init_Trace1 successfully, exitSave(true), noLock(false).
+[INFO] ATRACE(3450552,python):2026-12-31-12:02:26.724.999 [tracer_mgr_operate.c:248](tid:3450552) destroy object AutoFuse_Backend_Trace0, exitSave(true).
+[INFO] RUNTIME(3450552,python):2026-12-31-12:02:27.664.875 [runtime.cc:6106] 3450949 ReportRasRun: Report ras thread exits normally!
+[INFO] RUNTIME(3450552,python):2026-12-31-12:02:28.897.598 [runtime.cc:1645] 3450552 ~Runtime: runtime destructor.
+[INFO] RUNTIME(3450552,python):2026-12-31-12:02:28.897.679 [runtime.cc:6075] 3450552 DestroyReportRasThread: Join report ras thread OK.
+[INFO] RUNTIME(3450552,python):2026-12-31-12:02:28.897.684 [runtime.cc:1730] 3450552 WaitMonitorExit: wait monitor success, used count=0.
+[INFO] ATRACE(3450552,python):2026-12-31-12:02:28.901.823 [tracer_mgr_operate.c:248](tid:3450552) destroy object RUNTIME_ATRACE_DEV5_TS0, exitSave(false).
+[INFO] RUNTIME(3450552,python):2026-12-31-12:02:28.945.927 [stars_engine.cc:52] 3450552 ~StarsEngine: Destructor.
+[INFO] RUNTIME(3450552,python):2026-12-31-12:02:28.945.944 [engine.cc:85] 3450552 ~Engine: Destructor.
+[INFO] DRV(3450552,python):2026-12-31-12:02:28.946.005 [queue_interface.c:662][ascend][curpid:3450552,3450552][drv][queuemng][queueDeviceClose]queue close finish. (devId=5)
+[INFO] DRV(3450552,python):2026-12-31-12:02:28.946.012 [devmm_svm.c:2615][ascend][curpid:3450552,3450552][drv][devmm][drvMemDeviceCloseInner]DrvMemDeviceClose. (devid=5)
+[INFO] DRV(3450552,python):2026-12-31-12:02:28.946.034 [svm_mem_statistics.c:150][ascend][curpid:3450552,3450552][drv][devmm][_svm_mem_stats_show]HOST_MEM Mem stats (Bytes). (module_name=RUNTIME; module_id=7; current_alloced_size=0; allocated_peak_size=11341824; alloc_cnt=3; free_cnt=3)
+[INFO] DRV(3450552,python):2026-12-31-12:02:28.946.041 [svm_mem_statistics.c:156][ascend][curpid:3450552,3450552][drv][devmm][_svm_mem_stats_show]HOST_MEM Cached_size:12582912Bytes
+[INFO] DRV(3450552,python):2026-12-31-12:02:28.946.045 [svm_mem_statistics.c:150][ascend][curpid:3450552,3450552][drv][devmm][_svm_mem_stats_show]MEM_DEV_SMALL_HBM dev5 Mem stats (Bytes). (module_name=RUNTIME; module_id=7; current_alloced_size=655360; allocated_peak_size=737280; alloc_cnt=165; free_cnt=5)
+[INFO] DRV(3450552,python):2026-12-31-12:02:28.946.051 [svm_mem_statistics.c:156][ascend][curpid:3450552,3450552][drv][devmm][_svm_mem_stats_show]MEM_DEV_SMALL_HBM dev5 Cached_size:1441792Bytes
+[INFO] DRV(3450552,python):2026-12-31-12:02:28.946.056 [svm_mem_statistics.c:150][ascend][curpid:3450552,3450552][drv][devmm][_svm_mem_stats_show]MEM_DEV_SMALL_DDR dev5 Mem stats (Bytes). (module_name=RUNTIME; module_id=7; current_alloced_size=0; allocated_peak_size=16384; alloc_cnt=1; free_cnt=1)
+[INFO] DRV(3450552,python):2026-12-31-12:02:28.946.061 [svm_mem_statistics.c:156][ascend][curpid:3450552,3450552][drv][devmm][_svm_mem_stats_show]MEM_DEV_SMALL_DDR dev5 Cached_size:2097152Bytes
+[INFO] DRV(3450552,python):2026-12-31-12:02:28.946.070 [svm_mem_statistics.c:150][ascend][curpid:3450552,3450552][drv][devmm][_svm_mem_stats_show]MEM_DEV_HUGE_HBM dev5 Mem stats (Bytes). (module_name=UNKNOWN; module_id=0; current_alloced_size=107204608; allocated_peak_size=107204608; alloc_cnt=5; free_cnt=0)
+[INFO] DRV(3450552,python):2026-12-31-12:02:28.946.074 [svm_mem_statistics.c:150][ascend][curpid:3450552,3450552][drv][devmm][_svm_mem_stats_show]MEM_DEV_HUGE_HBM dev5 Mem stats (Bytes). (module_name=RUNTIME; module_id=7; current_alloced_size=0; allocated_peak_size=44040192; alloc_cnt=17; free_cnt=17)
+[INFO] DRV(3450552,python):2026-12-31-12:02:28.946.078 [svm_mem_statistics.c:150][ascend][curpid:3450552,3450552][drv][devmm][_svm_mem_stats_show]MEM_DEV_HUGE_HBM dev5 Mem stats (Bytes). (module_name=APP; module_id=33; current_alloced_size=192937984; allocated_peak_size=509607936; alloc_cnt=43; free_cnt=32)
+[INFO] DRV(3450552,python):2026-12-31-12:02:28.946.082 [svm_mem_statistics.c:150][ascend][curpid:3450552,3450552][drv][devmm][_svm_mem_stats_show]MEM_DEV_HUGE_HBM dev5 Mem stats (Bytes). (module_name=GE; module_id=45; current_alloced_size=0; allocated_peak_size=14680064; alloc_cnt=3; free_cnt=3)
+[INFO] DRV(3450552,python):2026-12-31-12:02:28.946.086 [svm_mem_statistics.c:156][ascend][curpid:3450552,3450552][drv][devmm][_svm_mem_stats_show]MEM_DEV_HUGE_HBM dev5 Cached_size:329003008Bytes
+[INFO] DRV(3450552,python):2026-12-31-12:02:28.946.089 [svm_mem_statistics.c:150][ascend][curpid:3450552,3450552][drv][devmm][_svm_mem_stats_show]MEM_DEV_HUGE_DDR dev5 Mem stats (Bytes). (module_name=RUNTIME; module_id=7; current_alloced_size=0; allocated_peak_size=2097152; alloc_cnt=1; free_cnt=1)
+[INFO] DRV(3450552,python):2026-12-31-12:02:28.946.094 [svm_mem_statistics.c:156][ascend][curpid:3450552,3450552][drv][devmm][_svm_mem_stats_show]MEM_DEV_HUGE_DDR dev5 Cached_size:2097152Bytes
+[INFO] DRV(3450552,python):2026-12-31-12:02:28.946.097 [svm_mem_statistics.c:150][ascend][curpid:3450552,3450552][drv][devmm][_svm_mem_stats_show]MEM_DEV_HUGE_P2P_HBM dev5 Mem stats (Bytes). (module_name=RUNTIME; module_id=7; current_alloced_size=0; allocated_peak_size=8388608; alloc_cnt=3; free_cnt=3)
+[INFO] DRV(3450552,python):2026-12-31-12:02:28.946.102 [svm_mem_statistics.c:156][ascend][curpid:3450552,3450552][drv][devmm][_svm_mem_stats_show]MEM_DEV_HUGE_P2P_HBM dev5 Cached_size:8388608Bytes
+[INFO] DRV(3450552,python):2026-12-31-12:02:28.990.510 [drv_share_log.c:240][ascend][curpid:3450552,3450552][drv][devmm][share_log_read_in_single_module]Close logical_device. (logical_devid=5; phyid=5; vfid=0; hostpid=3450552; devpid=8972)
+[INFO] DRV(3450552,python):2026-12-31-12:02:29.006.766 [event_sched.c:1515][ascend][curpid:3450552,3450552][drv][event-sche][eschedDeviceClose]The devId close success. (devId=5)
+[INFO] RUNTIME(3450552,python):2026-12-31-12:02:29.146.418 [task_fail_callback_data_manager.cc:93] 3450552 ~TaskFailCallBackManager: Destructor.
+[INFO] ATRACE(3450552,python):2026-12-31-12:02:29.420.635 [stacktrace_signal.c:194](tid:3450552) unregister all signal handlers, can not capture signal.
+[INFO] ATRACE(3450552,python):2026-12-31-12:02:30.576.887 [atrace_client_core.c:127](tid:3450916) atrace receive thread exited, devId=5.

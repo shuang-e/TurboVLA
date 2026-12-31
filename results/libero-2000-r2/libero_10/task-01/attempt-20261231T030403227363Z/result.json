@@ -1,0 +1,25 @@
+{
+  "script": "turbovla_libero_evaluation",
+  "ckpt_path": "/public_data/numericbridge/TurboVLA/checkpoints/libero/turbovla_libero.pth",
+  "task_suite_name": "libero_10",
+  "requested_task_ids": [
+    1
+  ],
+  "num_trials_per_task": 50,
+  "num_open_loop_steps": 12,
+  "seed": 7,
+  "precision": "bf16",
+  "dinov3_output_hidden_states": true,
+  "tasks": [
+    {
+      "task_id": 1,
+      "task_description": "put both the cream cheese box and the butter in the basket",
+      "episodes": 50,
+      "successes": 50,
+      "success_rate": 1.0
+    }
+  ],
+  "total_episodes": 50,
+  "total_successes": 50,
+  "overall_success_rate": 1.0
+}

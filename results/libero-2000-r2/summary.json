@@ -1,0 +1,434 @@
+{
+  "suites": {
+    "libero_10": {
+      "script": "turbovla_libero_evaluation_aggregate",
+      "ckpt_path": "/public_data/numericbridge/TurboVLA/checkpoints/libero/turbovla_libero.pth",
+      "task_suite_name": "libero_10",
+      "source_results": [
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_10/task-00/attempt-20261231T030403224407Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_10/task-01/attempt-20261231T030403227363Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_10/task-02/attempt-20261231T030403229205Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_10/task-03/attempt-20261231T030403230967Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_10/task-04/attempt-20261231T030403232793Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_10/task-05/attempt-20261231T030403234717Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_10/task-06/attempt-20261231T030403236511Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_10/task-07/attempt-20261231T030403238378Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_10/task-08/attempt-20261231T040232779720Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_10/task-09/attempt-20261231T041721925041Z/result.json"
+      ],
+      "seed": 7,
+      "precision": "bf16",
+      "num_open_loop_steps": 12,
+      "num_trials_per_task": 50,
+      "tasks": [
+        {
+          "task_id": 0,
+          "task_description": "put both the alphabet soup and the tomato sauce in the basket",
+          "episodes": 50,
+          "successes": 48,
+          "success_rate": 0.96
+        },
+        {
+          "task_id": 1,
+          "task_description": "put both the cream cheese box and the butter in the basket",
+          "episodes": 50,
+          "successes": 50,
+          "success_rate": 1.0
+        },
+        {
+          "task_id": 2,
+          "task_description": "turn on the stove and put the moka pot on it",
+          "episodes": 50,
+          "successes": 43,
+          "success_rate": 0.86
+        },
+        {
+          "task_id": 3,
+          "task_description": "put the black bowl in the bottom drawer of the cabinet and close it",
+          "episodes": 50,
+          "successes": 47,
+          "success_rate": 0.94
+        },
+        {
+          "task_id": 4,
+          "task_description": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+          "episodes": 50,
+          "successes": 49,
+          "success_rate": 0.98
+        },
+        {
+          "task_id": 5,
+          "task_description": "pick up the book and place it in the back compartment of the caddy",
+          "episodes": 50,
+          "successes": 50,
+          "success_rate": 1.0
+        },
+        {
+          "task_id": 6,
+          "task_description": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+          "episodes": 50,
+          "successes": 47,
+          "success_rate": 0.94
+        },
+        {
+          "task_id": 7,
+          "task_description": "put both the alphabet soup and the cream cheese box in the basket",
+          "episodes": 50,
+          "successes": 50,
+          "success_rate": 1.0
+        },
+        {
+          "task_id": 8,
+          "task_description": "put both moka pots on the stove",
+          "episodes": 50,
+          "successes": 46,
+          "success_rate": 0.92
+        },
+        {
+          "task_id": 9,
+          "task_description": "put the yellow and white mug in the microwave and close it",
+          "episodes": 50,
+          "successes": 50,
+          "success_rate": 1.0
+        }
+      ],
+      "total_episodes": 500,
+      "total_successes": 480,
+      "overall_success_rate": 0.96,
+      "policy_ms": {
+        "count": 10995,
+        "p50": 80.76588797848672,
+        "p95": 95.91338753234595
+      },
+      "episode_seconds": {
+        "count": 500,
+        "p50": 128.83027655346086,
+        "p95": 345.868658489862
+      }
+    },
+    "libero_spatial": {
+      "script": "turbovla_libero_evaluation_aggregate",
+      "ckpt_path": "/public_data/numericbridge/TurboVLA/checkpoints/libero/turbovla_libero.pth",
+      "task_suite_name": "libero_spatial",
+      "source_results": [
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_spatial/task-00/attempt-20261231T042116964216Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_spatial/task-01/attempt-20261231T044205167975Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_spatial/task-02/attempt-20261231T045442297189Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_spatial/task-03/attempt-20261231T045716327979Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_spatial/task-04/attempt-20261231T051544509007Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_spatial/task-05/attempt-20261231T052545614581Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_spatial/task-06/attempt-20261231T060229957966Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_spatial/task-07/attempt-20261231T060456984905Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_spatial/task-08/attempt-20261231T060510991278Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_spatial/task-09/attempt-20261231T061104045940Z/result.json"
+      ],
+      "seed": 7,
+      "precision": "bf16",
+      "num_open_loop_steps": 12,
+      "num_trials_per_task": 50,
+      "tasks": [
+        {
+          "task_id": 0,
+          "task_description": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+          "episodes": 50,
+          "successes": 50,
+          "success_rate": 1.0
+        },
+        {
+          "task_id": 1,
+          "task_description": "pick up the black bowl next to the ramekin and place it on the plate",
+          "episodes": 50,
+          "successes": 49,
+          "success_rate": 0.98
+        },
+        {
+          "task_id": 2,
+          "task_description": "pick up the black bowl from table center and place it on the plate",
+          "episodes": 50,
+          "successes": 50,
+          "success_rate": 1.0
+        },
+        {
+          "task_id": 3,
+          "task_description": "pick up the black bowl on the cookie box and place it on the plate",
+          "episodes": 50,
+          "successes": 49,
+          "success_rate": 0.98
+        },
+        {
+          "task_id": 4,
+          "task_description": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+          "episodes": 50,
+          "successes": 46,
+          "success_rate": 0.92
+        },
+        {
+          "task_id": 5,
+          "task_description": "pick up the black bowl on the ramekin and place it on the plate",
+          "episodes": 50,
+          "successes": 47,
+          "success_rate": 0.94
+        },
+        {
+          "task_id": 6,
+          "task_description": "pick up the black bowl next to the cookie box and place it on the plate",
+          "episodes": 50,
+          "successes": 49,
+          "success_rate": 0.98
+        },
+        {
+          "task_id": 7,
+          "task_description": "pick up the black bowl on the stove and place it on the plate",
+          "episodes": 50,
+          "successes": 48,
+          "success_rate": 0.96
+        },
+        {
+          "task_id": 8,
+          "task_description": "pick up the black bowl next to the plate and place it on the plate",
+          "episodes": 50,
+          "successes": 48,
+          "success_rate": 0.96
+        },
+        {
+          "task_id": 9,
+          "task_description": "pick up the black bowl on the wooden cabinet and place it on the plate",
+          "episodes": 50,
+          "successes": 50,
+          "success_rate": 1.0
+        }
+      ],
+      "total_episodes": 500,
+      "total_successes": 486,
+      "overall_success_rate": 0.972,
+      "policy_ms": {
+        "count": 4496,
+        "p50": 81.64900197880343,
+        "p95": 99.80430427822284
+      },
+      "episode_seconds": {
+        "count": 500,
+        "p50": 91.37141188402893,
+        "p95": 117.85469743837021
+      }
+    },
+    "libero_goal": {
+      "script": "turbovla_libero_evaluation_aggregate",
+      "ckpt_path": "/public_data/numericbridge/TurboVLA/checkpoints/libero/turbovla_libero.pth",
+      "task_suite_name": "libero_goal",
+      "source_results": [
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_goal/task-00/attempt-20261231T063527254036Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_goal/task-01/attempt-20261231T064331331132Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_goal/task-02/attempt-20261231T065525438213Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_goal/task-03/attempt-20261231T072031671368Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_goal/task-04/attempt-20261231T072633734804Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_goal/task-05/attempt-20261231T073546823962Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_goal/task-06/attempt-20261231T073615832178Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_goal/task-07/attempt-20261231T074240894646Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_goal/task-08/attempt-20261231T074532925002Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_goal/task-09/attempt-20261231T075516025899Z/result.json"
+      ],
+      "seed": 7,
+      "precision": "bf16",
+      "num_open_loop_steps": 12,
+      "num_trials_per_task": 50,
+      "tasks": [
+        {
+          "task_id": 0,
+          "task_description": "open the middle drawer of the cabinet",
+          "episodes": 50,
+          "successes": 50,
+          "success_rate": 1.0
+        },
+        {
+          "task_id": 1,
+          "task_description": "put the bowl on the stove",
+          "episodes": 50,
+          "successes": 49,
+          "success_rate": 0.98
+        },
+        {
+          "task_id": 2,
+          "task_description": "put the wine bottle on top of the cabinet",
+          "episodes": 50,
+          "successes": 50,
+          "success_rate": 1.0
+        },
+        {
+          "task_id": 3,
+          "task_description": "open the top drawer and put the bowl inside",
+          "episodes": 50,
+          "successes": 41,
+          "success_rate": 0.82
+        },
+        {
+          "task_id": 4,
+          "task_description": "put the bowl on top of the cabinet",
+          "episodes": 50,
+          "successes": 48,
+          "success_rate": 0.96
+        },
+        {
+          "task_id": 5,
+          "task_description": "push the plate to the front of the stove",
+          "episodes": 50,
+          "successes": 49,
+          "success_rate": 0.98
+        },
+        {
+          "task_id": 6,
+          "task_description": "put the cream cheese in the bowl",
+          "episodes": 50,
+          "successes": 47,
+          "success_rate": 0.94
+        },
+        {
+          "task_id": 7,
+          "task_description": "turn on the stove",
+          "episodes": 50,
+          "successes": 50,
+          "success_rate": 1.0
+        },
+        {
+          "task_id": 8,
+          "task_description": "put the bowl on the plate",
+          "episodes": 50,
+          "successes": 50,
+          "success_rate": 1.0
+        },
+        {
+          "task_id": 9,
+          "task_description": "put the wine bottle on the rack",
+          "episodes": 50,
+          "successes": 49,
+          "success_rate": 0.98
+        }
+      ],
+      "total_episodes": 500,
+      "total_successes": 483,
+      "overall_success_rate": 0.966,
+      "policy_ms": {
+        "count": 4860,
+        "p50": 81.77780394908041,
+        "p95": 98.36195863899775
+      },
+      "episode_seconds": {
+        "count": 500,
+        "p50": 70.94563543598633,
+        "p95": 126.60522713453392
+      }
+    },
+    "libero_object": {
+      "script": "turbovla_libero_evaluation_aggregate",
+      "ckpt_path": "/public_data/numericbridge/TurboVLA/checkpoints/libero/turbovla_libero.pth",
+      "task_suite_name": "libero_object",
+      "source_results": [
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_object/task-00/attempt-20261231T082613319831Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_object/task-01/attempt-20261231T083229391259Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_object/task-02/attempt-20261231T083556426368Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_object/task-03/attempt-20261231T084448517207Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_object/task-04/attempt-20261231T084906568182Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_object/task-05/attempt-20261231T085615644864Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_object/task-06/attempt-20261231T091516811500Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_object/task-07/attempt-20261231T091739838220Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_object/task-08/attempt-20261231T092138888013Z/result.json",
+        "/public_data/numericbridge/runs/libero-2000-r2/libero_object/task-09/attempt-20261231T092730953465Z/result.json"
+      ],
+      "seed": 7,
+      "precision": "bf16",
+      "num_open_loop_steps": 12,
+      "num_trials_per_task": 50,
+      "tasks": [
+        {
+          "task_id": 0,
+          "task_description": "pick up the alphabet soup and place it in the basket",
+          "episodes": 50,
+          "successes": 50,
+          "success_rate": 1.0
+        },
+        {
+          "task_id": 1,
+          "task_description": "pick up the cream cheese and place it in the basket",
+          "episodes": 50,
+          "successes": 48,
+          "success_rate": 0.96
+        },
+        {
+          "task_id": 2,
+          "task_description": "pick up the salad dressing and place it in the basket",
+          "episodes": 50,
+          "successes": 49,
+          "success_rate": 0.98
+        },
+        {
+          "task_id": 3,
+          "task_description": "pick up the bbq sauce and place it in the basket",
+          "episodes": 50,
+          "successes": 49,
+          "success_rate": 0.98
+        },
+        {
+          "task_id": 4,
+          "task_description": "pick up the ketchup and place it in the basket",
+          "episodes": 50,
+          "successes": 50,
+          "success_rate": 1.0
+        },
+        {
+          "task_id": 5,
+          "task_description": "pick up the tomato sauce and place it in the basket",
+          "episodes": 50,
+          "successes": 48,
+          "success_rate": 0.96
+        },
+        {
+          "task_id": 6,
+          "task_description": "pick up the butter and place it in the basket",
+          "episodes": 50,
+          "successes": 50,
+          "success_rate": 1.0
+        },
+        {
+          "task_id": 7,
+          "task_description": "pick up the milk and place it in the basket",
+          "episodes": 50,
+          "successes": 50,
+          "success_rate": 1.0
+        },
+        {
+          "task_id": 8,
+          "task_description": "pick up the chocolate pudding and place it in the basket",
+          "episodes": 50,
+          "successes": 50,
+          "success_rate": 1.0
+        },
+        {
+          "task_id": 9,
+          "task_description": "pick up the orange juice and place it in the basket",
+          "episodes": 50,
+          "successes": 50,
+          "success_rate": 1.0
+        }
+      ],
+      "total_episodes": 500,
+      "total_successes": 494,
+      "overall_success_rate": 0.988,
+      "policy_ms": {
+        "count": 5817,
+        "p50": 80.84027701988816,
+        "p95": 101.42112700268626
+      },
+      "episode_seconds": {
+        "count": 500,
+        "p50": 64.22717125655618,
+        "p95": 75.36461561950856
+      }
+    }
+  },
+  "seed": 7,
+  "trials_per_task": 50,
+  "action_chunk_length": 12,
+  "total_episodes": 2000,
+  "total_successes": 1943,
+  "overall_success_rate": 0.9715
+}

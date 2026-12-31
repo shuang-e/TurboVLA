@@ -1,0 +1,18 @@
+2026-12-31 12:17:30.601.719 Begin to initialize TeFusion.
+2026-12-31 12:17:30.602.036 Te config info has been initialized.
+2026-12-31 12:17:30.602.079 Signal manager has been initialized.
+2026-12-31 12:17:30.602.081 Dfx manager has been initialized.
+2026-12-31 12:17:33.241.204 CannKb has been initialized.
+2026-12-31 12:17:33.251.724 PythonApiCall has been initialized.
+2026-12-31 12:17:33.252.137 Multi process has been checked.
+2026-12-31 12:17:33.548.078 Parallel Compilation has been initialized.
+2026-12-31 12:17:33.548.099 Python adapter manager has been initialized.
+2026-12-31 12:17:33.548.944 Kernel meta tempDir has been created.
+2026-12-31 12:17:33.902.137 TeFusion has been initialized successfully.
+2026-12-31 12:18:16.386.857 Finish subgraph compile. ThreadId:281466201829664|Total task cout:5
+2026-12-31 12:18:16.406.159 Finish subgraph compile. ThreadId:281466201829664|Total task cout:1
+2026-12-31 14:10:55.188.208 Begin to finalize TeFusion.
+2026-12-31 14:10:55.214.569 Files under kernel meta dir and kernel meta temp dir has been removed.
+2026-12-31 14:10:55.341.957 CannKb has been finalized.
+2026-12-31 14:10:55.346.203 Python module has been reset.
+2026-12-31 14:10:55.346.230 TeFusion has been finalized successfully.

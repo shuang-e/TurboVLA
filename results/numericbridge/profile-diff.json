@@ -1,0 +1,27 @@
+{
+  "shape_a": [
+    20,
+    12,
+    7
+  ],
+  "shape_b": [
+    20,
+    12,
+    7
+  ],
+  "same_shape": true,
+  "max_abs": 0.0,
+  "mean_abs": 0.0,
+  "p95_abs": 0.0,
+  "max_rel": 0.0,
+  "allclose_1e-3": true,
+  "allclose_1e-2": true,
+  "episode_success_a": true,
+  "episode_success_b": true,
+  "latency_p50_ms_a": 78.33940297132358,
+  "latency_p95_ms_a": 80.57418172829784,
+  "latency_p50_ms_b": 77.8641970246099,
+  "latency_p95_ms_b": 78.31298869568855,
+  "episode_ms_a": 54533.34689105395,
+  "episode_ms_b": 54498.51376004517
+}

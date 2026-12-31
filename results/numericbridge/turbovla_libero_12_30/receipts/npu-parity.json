@@ -1,0 +1,36 @@
+{
+  "kind": "environment-parity-input",
+  "schema_version": 1,
+  "backend": "cann",
+  "framework": {
+    "name": "torch",
+    "status": "observed",
+    "value": "2.5.1",
+    "source": "installed-distribution"
+  },
+  "libraries": {
+    "torch": "2.5.1",
+    "transformers": "4.56.0",
+    "peft": "0.19.1",
+    "accelerate": "1.5.2",
+    "diffusers": "0.38.0",
+    "mindspeed": "0.12.1",
+    "tokenizers": "0.22.2",
+    "timm": "1.0.27",
+    "mujoco": "3.2.3",
+    "robosuite": "1.4.0",
+    "bddl": "1.0.1",
+    "gym": "0.25.2"
+  },
+  "source_state": {
+    "framework": {
+      "status": "installed_wheel",
+      "editable": false
+    },
+    "plugin": {
+      "status": "installed_wheel",
+      "editable": false
+    }
+  },
+  "checkpoint_sha256": "d031ad7be05a2f5d04afb3194ed26b0cb46083685edee7a5e145078a37d26bab"
+}

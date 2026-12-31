@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "backend": "cann",
+  "framework": {
+    "name": "torch",
+    "status": "observed",
+    "value": "2.5.1",
+    "source": "installed-distribution"
+  },
+  "plugin": {
+    "name": "torch_npu",
+    "status": "observed",
+    "value": "2.5.1.post1",
+    "source": "installed-distribution"
+  },
+  "runtime": {
+    "status": "unknown"
+  },
+  "driver": {
+    "status": "observed",
+    "value": "25.5.1",
+    "source": "ascend-driver-version-file"
+  },
+  "container": {
+    "status": "not-applicable"
+  },
+  "hardware": {
+    "status": "observed",
+    "value": "Ascend 910B3",
+    "source": "declared-hardware"
+  },
+  "source_state": {
+    "framework": {
+      "status": "installed_wheel",
+      "editable": false
+    },
+    "plugin": {
+      "status": "installed_wheel",
+      "editable": false
+    }
+  }
+}

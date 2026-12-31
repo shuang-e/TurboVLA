@@ -1,0 +1,13 @@
+2026-12-31 12:43:04.387.759 Compile process detail:Thread Id:281466420064544|Op Id:7|Op Type:TransData|init disk cache
+2026-12-31 12:43:04.441.742 Compile process detail:Thread Id:281466420064544|Op Id:7|Op Type:TransData|reuse binary
+2026-12-31 12:43:04.441.878 Compile process detail:Thread Id:281466420064544|Op Id:6|Op Type:Conv2D|init disk cache
+2026-12-31 12:43:04.504.305 Compile process detail:Thread Id:281466420064544|Op Id:6|Op Type:Conv2D|reuse binary
+2026-12-31 12:43:04.504.896 Compile process detail:Thread Id:281466420064544|Op Id:5|Op Type:Cast|get mutex lock
+2026-12-31 12:43:04.504.967 Compile process detail:Thread Id:281466420064544|Op Id:5|Op Type:Cast|init disk cache
+2026-12-31 12:43:04.506.154 Compile process detail:Thread Id:281466420064544|Op Id:5|Op Type:Cast|reuse disk cache
+2026-12-31 12:43:04.506.213 Compile process detail:Thread Id:281466420064544|Op Id:3|Op Type:TransData|init disk cache
+2026-12-31 12:43:04.511.588 Compile process detail:Thread Id:281466420064544|Op Id:3|Op Type:TransData|reuse binary
+2026-12-31 12:43:04.511.670 Compile process detail:Thread Id:281466420064544|Op Id:1|Op Type:TransData|init disk cache
+2026-12-31 12:43:04.518.569 Compile process detail:Thread Id:281466420064544|Op Id:1|Op Type:TransData|reuse binary
+2026-12-31 12:43:04.566.083 Compile process detail:Thread Id:281466420064544|Op Id:3|Op Type:MemSet|init disk cache
+2026-12-31 12:43:04.568.426 Compile process detail:Thread Id:281466420064544|Op Id:3|Op Type:MemSet|reuse binary

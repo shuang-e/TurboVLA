@@ -1,0 +1,43 @@
+{
+  "kind": "plugin-discovery",
+  "schema_version": 1,
+  "stage_filter": "framework-adapt",
+  "decision_policy": "agent_choice_with_fail_fast_fallback",
+  "builtin_default_on": [
+    "tools/summarize_log.py",
+    "tools/summarize_profile.py"
+  ],
+  "rules": [
+    "Use builtin_default_on and default_active_ids (already-installed zero/low-overhead tools) directly when helpful.",
+    "Activate selective_opt_in_ids (heavy toolchains, external services, or plugins requiring clone/install) only when the stage hits a matching bottleneck and disk/time budget justifies the overhead.",
+    "Simple issues should take the NumericBridge default path directly without spinning up heavy orchestration plugins.",
+    "Never mutate core framework/torch/torch_npu versions; re-check check_env_parity.py after any package install.",
+    "On a single plugin error or install failure, immediately fall back to the NumericBridge default path.",
+    "All external plugin outputs must pass independent NumericBridge verification (acceptance.py / kernel_check.py)."
+  ],
+  "default_active_ids": [],
+  "selective_opt_in_ids": [
+    "ascendbridge"
+  ],
+  "available_ids": [],
+  "installable_ids": [
+    "ascendbridge"
+  ],
+  "plugins": [
+    {
+      "id": "ascendbridge",
+      "stage": "framework-adapt",
+      "available": false,
+      "activation_mode": "opt_in",
+      "footprint": "light_clone_mb",
+      "detected_via": [],
+      "version": null,
+      "location": null,
+      "install_policy": "clone_private_only",
+      "install_hint": "Shallow-clone AI4Science/SLAI-AscendBridge into <case_dir>/plugins/SLAI-AscendBridge (~10-30 MB; requires routine-setup grant; never touch shared images).",
+      "handoff_tool": "skills/framework-adapt/scripts/ascendbridge_handoff.py",
+      "use_when": "Ascend NPU adaptation or Diffusers/LoRA launch fails after >=2 direct attempts.",
+      "role": "Ascend NPU adaptation, Diffusers/LoRA migration, and launch self-healing"
+    }
+  ]
+}

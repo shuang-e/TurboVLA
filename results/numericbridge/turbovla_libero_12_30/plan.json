@@ -1,0 +1,319 @@
+{
+  "schema_version": 1,
+  "id": "inference-A-cpu-fp32",
+  "root": ".",
+  "budget_seconds": 14400,
+  "workload": {
+    "task": "inference",
+    "sides": [
+      "A",
+      "cpu-fp32"
+    ],
+    "mode": "cpu-ref",
+    "cpu_dtype": "fp32"
+  },
+  "stages": [
+    {
+      "id": "capture-A",
+      "skill": "precision-compare",
+      "side": "A",
+      "depends_on": [],
+      "argv": [
+        "TODO-capture-command",
+        "--output",
+        "{run}/capture",
+        "--receipt",
+        "{run}/receipt.json"
+      ],
+      "execution": "environments/A.json",
+      "inputs": [
+        "inputs"
+      ],
+      "outputs": {
+        "packet": "capture",
+        "scores": "capture/scores.json",
+        "tensors": "capture/tensors.json",
+        "receipt": "receipt.json"
+      },
+      "timeout": 3600,
+      "checks": [
+        {
+          "output": "receipt",
+          "pointer": "/ready",
+          "equals": true
+        }
+      ],
+      "on_check_failure": "framework-adapt"
+    },
+    {
+      "id": "capture-cpu-fp32",
+      "skill": "precision-compare",
+      "side": "cpu-fp32",
+      "depends_on": [],
+      "argv": [
+        "TODO-cpu-fp32-reference-command",
+        "--output",
+        "{run}/capture",
+        "--receipt",
+        "{run}/receipt.json"
+      ],
+      "execution": "environments/cpu-fp32.json",
+      "inputs": [
+        "inputs"
+      ],
+      "outputs": {
+        "packet": "capture",
+        "scores": "capture/scores.json",
+        "tensors": "capture/tensors.json",
+        "receipt": "receipt.json"
+      },
+      "timeout": 3600,
+      "checks": [
+        {
+          "output": "receipt",
+          "pointer": "/ready",
+          "equals": true
+        }
+      ],
+      "on_check_failure": "framework-adapt"
+    },
+    {
+      "id": "capture-A-repeat",
+      "skill": "precision-compare",
+      "side": "A",
+      "depends_on": [
+        "capture-A"
+      ],
+      "argv": [
+        "TODO-capture-command",
+        "--output",
+        "{run}/capture",
+        "--receipt",
+        "{run}/receipt.json",
+        "--side-id",
+        "A-repeat"
+      ],
+      "execution": "environments/A.json",
+      "inputs": [
+        "inputs"
+      ],
+      "outputs": {
+        "packet": "capture",
+        "scores": "capture/scores.json",
+        "tensors": "capture/tensors.json",
+        "receipt": "receipt.json"
+      },
+      "timeout": 3600,
+      "checks": [
+        {
+          "output": "receipt",
+          "pointer": "/ready",
+          "equals": true
+        }
+      ],
+      "on_check_failure": "framework-adapt",
+      "cache": false
+    },
+    {
+      "id": "check-exact",
+      "skill": "precision-compare",
+      "depends_on": [
+        "capture-A",
+        "capture-cpu-fp32"
+      ],
+      "argv": [
+        "TODO-exact-check-command",
+        "--contract",
+        "{root}/contracts/exact-checks.json",
+        "--side-a-scores",
+        "{artifact:capture-A:scores}",
+        "--side-a-tensors",
+        "{artifact:capture-A:tensors}",
+        "--side-b-scores",
+        "{artifact:capture-cpu-fp32:scores}",
+        "--side-b-tensors",
+        "{artifact:capture-cpu-fp32:tensors}",
+        "--output",
+        "{run}/report.json"
+      ],
+      "inputs": [
+        "contracts/exact-checks.json"
+      ],
+      "outputs": {
+        "report": "report.json"
+      },
+      "timeout": 600
+    },
+    {
+      "id": "compare-scores",
+      "skill": "precision-compare",
+      "depends_on": [
+        "capture-A",
+        "capture-cpu-fp32"
+      ],
+      "argv": [
+        "/mnt/hqy/miniconda3/bin/python",
+        "/mnt/hqy/NumericBridge/skills/precision-compare/scripts/compare_target_scores.py",
+        "--contract",
+        "{root}/contracts/scores.json",
+        "--side-a",
+        "{artifact:capture-A:scores}",
+        "--side-b",
+        "{artifact:capture-cpu-fp32:scores}",
+        "--exit-zero",
+        "--output",
+        "{run}/report.json"
+      ],
+      "inputs": [
+        "contracts/scores.json",
+        "/mnt/hqy/NumericBridge/skills/precision-compare/scripts/compare_target_scores.py",
+        "/mnt/hqy/NumericBridge/skills/precision-compare/scripts/score_metrics.py",
+        "/mnt/hqy/NumericBridge/skills/precision-compare/scripts/conditions.py",
+        "/mnt/hqy/NumericBridge/skills/precision-compare/scripts/_core.py"
+      ],
+      "outputs": {
+        "report": "report.json"
+      },
+      "timeout": 1800
+    },
+    {
+      "id": "compare-distributions",
+      "skill": "precision-compare",
+      "depends_on": [
+        "capture-A",
+        "capture-cpu-fp32"
+      ],
+      "argv": [
+        "/mnt/hqy/miniconda3/bin/python",
+        "/mnt/hqy/NumericBridge/skills/precision-compare/scripts/compare_distributions.py",
+        "--contract",
+        "{root}/contracts/distributions.json",
+        "--side-a",
+        "{artifact:capture-A:tensors}",
+        "--side-b",
+        "{artifact:capture-cpu-fp32:tensors}",
+        "--exit-zero",
+        "--output",
+        "{run}/report.json"
+      ],
+      "inputs": [
+        "contracts/distributions.json",
+        "/mnt/hqy/NumericBridge/skills/precision-compare/scripts/compare_distributions.py",
+        "/mnt/hqy/NumericBridge/skills/precision-compare/scripts/artifact_io.py",
+        "/mnt/hqy/NumericBridge/skills/precision-compare/scripts/conditions.py",
+        "/mnt/hqy/NumericBridge/skills/precision-compare/scripts/_core.py"
+      ],
+      "outputs": {
+        "report": "report.json"
+      },
+      "timeout": 1800
+    },
+    {
+      "id": "compare-scores-noise",
+      "skill": "precision-compare",
+      "depends_on": [
+        "capture-A",
+        "capture-A-repeat"
+      ],
+      "argv": [
+        "/mnt/hqy/miniconda3/bin/python",
+        "/mnt/hqy/NumericBridge/skills/precision-compare/scripts/compare_target_scores.py",
+        "--contract",
+        "{root}/contracts/scores.json",
+        "--side-a",
+        "{artifact:capture-A:scores}",
+        "--side-b",
+        "{artifact:capture-A-repeat:scores}",
+        "--exit-zero",
+        "--output",
+        "{run}/report.json"
+      ],
+      "inputs": [
+        "contracts/scores.json",
+        "/mnt/hqy/NumericBridge/skills/precision-compare/scripts/compare_target_scores.py",
+        "/mnt/hqy/NumericBridge/skills/precision-compare/scripts/score_metrics.py",
+        "/mnt/hqy/NumericBridge/skills/precision-compare/scripts/conditions.py",
+        "/mnt/hqy/NumericBridge/skills/precision-compare/scripts/_core.py"
+      ],
+      "outputs": {
+        "report": "report.json"
+      },
+      "timeout": 1800
+    },
+    {
+      "id": "compare-distributions-noise",
+      "skill": "precision-compare",
+      "depends_on": [
+        "capture-A",
+        "capture-A-repeat"
+      ],
+      "argv": [
+        "/mnt/hqy/miniconda3/bin/python",
+        "/mnt/hqy/NumericBridge/skills/precision-compare/scripts/compare_distributions.py",
+        "--contract",
+        "{root}/contracts/distributions.json",
+        "--side-a",
+        "{artifact:capture-A:tensors}",
+        "--side-b",
+        "{artifact:capture-A-repeat:tensors}",
+        "--exit-zero",
+        "--output",
+        "{run}/report.json"
+      ],
+      "inputs": [
+        "contracts/distributions.json",
+        "/mnt/hqy/NumericBridge/skills/precision-compare/scripts/compare_distributions.py",
+        "/mnt/hqy/NumericBridge/skills/precision-compare/scripts/artifact_io.py",
+        "/mnt/hqy/NumericBridge/skills/precision-compare/scripts/conditions.py",
+        "/mnt/hqy/NumericBridge/skills/precision-compare/scripts/_core.py"
+      ],
+      "outputs": {
+        "report": "report.json"
+      },
+      "timeout": 1800
+    },
+    {
+      "id": "acceptance",
+      "skill": "precision-compare",
+      "depends_on": [
+        "check-exact",
+        "compare-scores",
+        "compare-distributions",
+        "compare-scores-noise",
+        "compare-distributions-noise"
+      ],
+      "argv": [
+        "/mnt/hqy/miniconda3/bin/python",
+        "/mnt/hqy/NumericBridge/skills/precision-compare/scripts/acceptance.py",
+        "--report",
+        "{artifact:compare-scores:report}",
+        "--report",
+        "{artifact:compare-distributions:report}",
+        "--noise-for",
+        "{artifact:compare-scores:report}",
+        "{artifact:compare-scores-noise:report}",
+        "--noise-for",
+        "{artifact:compare-distributions:report}",
+        "{artifact:compare-distributions-noise:report}",
+        "--exact-report",
+        "{artifact:check-exact:report}",
+        "--sides",
+        "A",
+        "cpu-fp32",
+        "--dtype",
+        "bf16",
+        "--exit-zero",
+        "--output",
+        "{run}/acceptance.json"
+      ],
+      "inputs": [
+        "/mnt/hqy/NumericBridge/skills/precision-compare/scripts/acceptance.py"
+      ],
+      "outputs": {
+        "acceptance": "acceptance.json"
+      },
+      "timeout": 600,
+      "acceptance_output": "acceptance"
+    }
+  ]
+}

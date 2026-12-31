@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "sides": {
+    "side_a": "A",
+    "side_b": "cpu-fp32"
+  },
+  "required_checks": [
+    "checkpoint-sha256",
+    "nan-inf-free",
+    "token-ids",
+    "attention-mask"
+  ]
+}

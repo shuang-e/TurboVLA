@@ -1,0 +1,67 @@
+{
+  "status": "partial",
+  "stage": "delivery",
+  "next_action": "CPU reference comparison remains open because the dispatch constraint required NPU-only execution.",
+  "running_jobs": [],
+  "sessions": 1,
+  "delivery_summary": {
+    "schema_version": 1,
+    "original": {
+      "verdict": "incomplete",
+      "verification": "supported_native",
+      "evidence": [
+        "/public_data/numericbridge/runs/standard-suites/summary.json",
+        "/public_data/numericbridge/runs/profile-diff.json"
+      ]
+    },
+    "delivery": {
+      "outcome": "partial",
+      "evidence": [
+        "/mnt/hqy/numericbridge_cases/turbovla_libero_12_30/evidence-index.json",
+        "/public_data/numericbridge/runs/standard-suites/summary.json"
+      ],
+      "open_items": [
+        "CPU reference capture and NPU-vs-CPU numerical comparison were not run because the task constraint specified NPU-only execution."
+      ]
+    },
+    "candidates": []
+  },
+  "failure_policy": "diagnose",
+  "completion_goal": "restore_original_acceptance",
+  "stage_telemetry": {
+    "stages": [
+      {
+        "stage": "request",
+        "entered_at": "2026-12-30T16:39:04.224475+00:00",
+        "exited_at": "2026-12-30T16:39:04.224475+00:00",
+        "attempts": 1,
+        "command_wall_seconds": 0.0
+      },
+      {
+        "stage": "environment",
+        "entered_at": "2026-12-31T00:39:00+00:00",
+        "exited_at": "2026-12-31T03:01:36+00:00",
+        "attempts": 1,
+        "command_wall_seconds": 8536.0
+      },
+      {
+        "stage": "comparison",
+        "entered_at": "2026-12-31T01:23:50+00:00",
+        "exited_at": "2026-12-31T03:01:36+00:00",
+        "attempts": 1,
+        "command_wall_seconds": 5866.0
+      },
+      {
+        "stage": "delivery",
+        "entered_at": "2026-12-31T03:01:36+00:00",
+        "attempts": 1,
+        "command_wall_seconds": 0.0
+      }
+    ]
+  },
+  "delivery": "/mnt/hqy/numericbridge_cases/turbovla_libero_12_30/evidence-index.json",
+  "open_items": [
+    "CPU reference capture and NPU-vs-CPU numerical comparison were not run because the task constraint specified NPU-only execution."
+  ],
+  "resume_when": "If CPU comparison becomes required, provide/authorize a CPU execution scope and rerun the fixed nb-default-v1 comparison."
+}
